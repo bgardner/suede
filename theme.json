@@ -155,7 +155,7 @@
 							"fontStyle": "normal",
 							"fontWeight": "300 800",
 							"src": [
-								"file:./assets/fonts/google-sans-code/google-sans-code.woff2"
+								"file:./assets/fonts/google-sans/google-sans-code.woff2"
 							]
 						}
 					],
