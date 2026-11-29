@@ -52,11 +52,11 @@ Before adding an element, determine whether hierarchy, typography, space, imager
 
 ### Typography
 
-Use **Google Sans Flex** as the primary typeface. Standard width is the default for body copy, navigation, controls, and most headings. Use variable width selectively to create contrast while preserving typographic continuity.
+Use **Google Sans Flex** as the primary typeface for headings, body copy, navigation, and interface elements. Establish hierarchy through scale, weight, spacing, and contrast rather than introducing additional typefaces.
 
-Use **110% expanded** for large editorial statements, hero typography, numerals, pull quotes, and moments that benefit from greater presence and horizontal scale. Use **85% condensed** when density or verticality strengthens the composition, particularly for oversized headlines, section markers, or narrow compositions.
+Use **Google Sans Code** as the complementary monospace typeface for code, technical references, metadata, and select interface details. Its use should be purposeful, reinforcing structure and precision without becoming decorative.
 
-Expanded and condensed widths are expressive tools, not alternate defaults or remedies for poorly fitted text. Keep sustained reading copy at standard width. Choose a consistent role for each expressive width rather than switching proportions arbitrarily.
+Maintain typographic continuity throughout the composition. Favor deliberate changes in scale over excessive variation in weight. Use generous line spacing for sustained reading and tighter line spacing for display typography. Let hierarchy and proportion create expression while preserving clarity and restraint.
 
 A secondary or accent typeface may be introduced when it strengthens the subject or editorial character. Assign it a defined role, such as display headings or quotations, and preserve the primary face for supporting typography. Do not add typefaces solely to create variety.
 
