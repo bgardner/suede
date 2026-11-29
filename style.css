@@ -50,38 +50,6 @@ button,
 	padding: 2px 4px;
 }
 
-/* Forms
----------------------------------------- */
-
-input,
-select,
-textarea {
-	box-sizing: border-box;
-	font-family: inherit;
-	font-size: inherit;
-	font-weight: inherit;
-	line-height: var(--wp--custom--line-height--medium);
-	width: 100%;
-}
-
-input:not([type="submit"]):focus,
-textarea:focus {
-	border-color: var(--wp--preset--color--accent);
-	outline: 1px solid var(--wp--preset--color--accent);
-}
-
-input[type="checkbox"],
-input[type="image"],
-input[type="radio"] {
-	width: auto;
-}
-
-::placeholder {
-	color: inherit;
-	font-size: var(--wp--preset--font-size--x-small);
-	opacity: 0.5;
-}
-
 /* Blocks
 ---------------------------------------- */
 

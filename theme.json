@@ -480,7 +480,7 @@
 			"background": "var(--wp--preset--color--white)",
 			"text": "var(--wp--preset--color--black)"
 		},
-		"css": "html { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; } ::selection { background-color: var(--wp--preset--color--accent); color: var(--wp--preset--color--white); }",
+		"css": "html { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; } ::placeholder { opacity: 0.5; } ::selection { background-color: var(--wp--preset--color--accent); color: var(--wp--preset--color--white); }",
 		"elements": {
 			"button": {
 				"border": {
@@ -573,6 +573,15 @@
 					"fontSize": "var(--wp--preset--font-size--x-small)"
 				}
 			},
+			"label": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xxx-small)",
+					"fontWeight": "500",
+					"letterSpacing": "0.05em",
+					"lineHeight": "var(--wp--custom--line-height--medium)",
+					"textTransform": "uppercase"
+				}
+			},
 			"link": {
 				"color": {
 					"text": "var(--wp--preset--color--black)"
@@ -596,6 +605,7 @@
 				"css": "a, a:not(.wp-element-button) { text-decoration-thickness: 1px; text-underline-offset: 2px; }"
 			},
 			"select": {
+				"css": "{ box-sizing: border-box; width: 100%; }",
 				"spacing": {
 					"padding": {
 						"top": "5px",
@@ -616,12 +626,37 @@
 					"background": "transparent",
 					"text": "inherit"
 				},
+				"css": "{ box-sizing: border-box; width: 100%; }",
 				"spacing": {
 					"padding": {
 						"top": "10px",
 						"right": "15px",
 						"bottom": "10px",
 						"left": "15px"
+					}
+				},
+				"typography": {
+					"fontFamily": "inherit",
+					"fontSize": "var(--wp--preset--font-size--x-small)",
+					"fontWeight": "inherit",
+					"lineHeight": "var(--wp--custom--line-height--large)"
+				},
+				":focus": {
+					"border": {
+						"color": "var(--wp--preset--color--accent)"
+					},
+					"outline": {
+						"color": "var(--wp--preset--color--accent)",
+						"style": "solid",
+						"width": "1px"
+					}
+				},
+				"::placeholder": {
+					"color": {
+						"text": "inherit"
+					},
+					"typography": {
+						"fontSize": "var(--wp--preset--font-size--x-small)"
 					}
 				}
 			}
