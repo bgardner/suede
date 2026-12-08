@@ -52,19 +52,17 @@ Before adding an element, determine whether hierarchy, typography, space, imager
 
 ### Typography
 
-Use **Google Sans Flex** as the primary typeface for headings, body copy, navigation, and interface elements. Standard width is the default. Establish hierarchy through scale, weight, width, spacing, and contrast rather than introducing additional typefaces.
-
-Use **110% Expanded** for large editorial statements, hero typography, and compositions that benefit from greater presence and horizontal scale. Use **85% Condensed** when density, verticality, or tighter proportions strengthen the composition. Condensed may also be effective for eyebrows, buttons, section markers, and compact interface labels where appropriate.
-
-Expanded and Condensed are expressive tools, not alternate defaults or remedies for poorly fitted text. Keep sustained reading copy at standard width. Assign each expressive width a deliberate role rather than varying proportions arbitrarily.
+Use **Google Sans Flex** as the primary typeface for headings, body copy, navigation, and interface elements. Establish hierarchy through scale, weight, spacing, and contrast rather than introducing additional typefaces.
 
 Use **Google Sans Code** as the complementary monospace typeface for code, technical references, metadata, and select interface details. Its use should be purposeful, reinforcing structure and precision without becoming decorative.
 
 Maintain typographic continuity throughout the composition. Favor deliberate changes in scale over excessive variation in weight. Use generous line spacing for sustained reading and tighter line spacing for display typography. Let hierarchy and proportion create expression while preserving clarity and restraint.
 
+Use italics for emphasis, quotations, titles, and moments of editorial expression. Favor native font rendering over synthetic styling.
+
 A secondary or accent typeface may be introduced when it strengthens the subject or editorial character. Assign it a defined role, such as display headings or quotations, and preserve the primary face for supporting typography. Do not add typefaces solely to create variety.
 
-Set body text at **18px**, **400** weight, with a **1.75 line height**. Headings default to **500** weight with no added letter spacing. Use **1.0 line height** for display headings where the letterforms and wrapping remain clear; increase it for smaller or multiline reading headings when needed. Use **600** weight selectively for strong emphasis rather than as a default display weight.
+Set body text at **18px**, **400** weight, with a **1.75 line height**. Headings default to **500** weight with no added letter spacing. Use **1.0 line height** for display headings where the letterforms and wrapping remain clear; increase it for smaller or multiline headings when needed. Use **600** weight selectively for strong emphasis rather than as a default display weight.
 
 Use the type scale **12, 14, 16, 18, 20, 24, 30, 36, 48, and 60px** as the standard hierarchy. Sizes above 18px may scale fluidly with the viewport. Display type may exceed 60px when its role requires greater presence; treat this as an intentional extension, not a new default. Avoid arbitrary intermediate sizes when the existing scale establishes the relationship.
 
