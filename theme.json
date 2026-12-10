@@ -470,7 +470,7 @@
 			"background": "var(--wp--preset--color--white)",
 			"text": "var(--wp--preset--color--black)"
 		},
-		"css": "html { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; } ::placeholder { opacity: 0.5; } ::selection { background-color: var(--wp--preset--color--accent); color: var(--wp--preset--color--white); }",
+		"css": "body { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; } ::placeholder { opacity: 0.5; } ::selection { background-color: var(--wp--preset--color--accent); color: var(--wp--preset--color--white); }",
 		"elements": {
 			"button": {
 				"border": {
