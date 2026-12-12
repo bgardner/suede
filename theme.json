@@ -296,10 +296,6 @@
 				"css": "& .wp-block-navigation-item:hover { color: var(--wp--preset--color--accent); }",
 				"spacing": {
 					"blockGap": "var(--wp--preset--spacing--20)"
-				},
-				"typography": {
-					"fontSize": "var(--wp--preset--font-size--xx-small)",
-					"fontWeight": "500"
 				}
 			},
 			"core/paragraph": {
@@ -469,7 +465,7 @@
 			"background": "var(--wp--preset--color--white)",
 			"text": "var(--wp--preset--color--black)"
 		},
-		"css": "body { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; } ::placeholder { opacity: 0.5; } ::selection { background-color: var(--wp--preset--color--accent); color: var(--wp--preset--color--white); }",
+		"css": "body { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; } ::placeholder { opacity: 0.6; } ::selection { background-color: var(--wp--preset--color--accent); color: var(--wp--preset--color--white); }",
 		"elements": {
 			"button": {
 				"border": {
@@ -676,7 +672,6 @@
 	"templateParts": [
 		{ "area": "header", "name": "header", "title": "Header" },
 		{ "area": "footer", "name": "footer", "title": "Footer" },
-		{ "area": "sidebar", "name": "sidebar", "title": "Sidebar" },
 		{ "area": "navigation-overlay", "name": "navigation-overlay", "title": "Navigation Overlay" }
 	],
 	"customTemplates": [

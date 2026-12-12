@@ -86,7 +86,7 @@ Use **Fade Down**, **Fade Up**, **Fade Right**, or **Fade Left** when imagery ne
 
 ### Layout and spacing
 
-Use two maximum widths according to content:
+Use two global layout widths according to content. Introduce narrower local constraints when the composition benefits from a more focused measure.
 
 * **640px:** Sustained reading and long-form text.
 * **1280px:** Broad page compositions, navigation, grids, columns, and substantial imagery.

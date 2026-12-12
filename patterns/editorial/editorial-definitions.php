@@ -12,14 +12,14 @@
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph -->
-			<p><strong>Pattern</strong></p>
+			<p><strong><?php echo esc_html__( 'Pattern', 'suede' ); ?></strong></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"width":"65%"} -->
 		<div class="wp-block-column" style="flex-basis:65%">
 			<!-- wp:paragraph -->
-			<p><strong>Definition</strong></p>
+			<p><strong><?php echo esc_html__( 'Definition', 'suede' ); ?></strong></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->

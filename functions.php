@@ -9,6 +9,5 @@
  */
 
 require get_template_directory() . '/inc/editor.php';
-require get_template_directory() . '/inc/icons.php';
 require get_template_directory() . '/inc/patterns.php';
 require get_template_directory() . '/inc/setup.php';

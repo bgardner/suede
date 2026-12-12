@@ -22,13 +22,17 @@
 			</article>
 			<!-- /wp:group -->
 		<!-- /wp:post-template -->
-		<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
-			<!-- wp:query-pagination-previous /-->
-			<!-- wp:query-pagination-next /-->
-		<!-- /wp:query-pagination -->
+		<!-- wp:group {"style":{"spacing":{"margin":{"top":"0"}}},"layout":{"type":"default"}} -->
+		<div class="wp-block-group" style="margin-top:0">
+			<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
+				<!-- wp:query-pagination-previous /-->
+				<!-- wp:query-pagination-next /-->
+			<!-- /wp:query-pagination -->
+		</div>
+		<!-- /wp:group -->
 		<!-- wp:query-no-results -->
 			<!-- wp:paragraph -->
-			<p><?php esc_html_e( 'No posts found.', 'suede' ); ?></p>
+			<p><?php esc_html_e( 'No results found.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		<!-- /wp:query-no-results -->
 	</div>
