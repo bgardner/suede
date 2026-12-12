@@ -28,13 +28,16 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
 
-== Font ==
+== Fonts ==
 
-The included font is licensed under the SIL Open Font License, Version 1.1.
+The included fonts are licensed under the SIL Open Font License, Version 1.1.
 License URL: https://openfontlicense.org/open-font-license-official-text/
 
 Google Sans Flex Font
 https://fonts.google.com/specimen/Google+Sans+Flex
+
+Google Sans Code Font
+https://fonts.google.com/specimen/Google+Sans+Code
 
 == Images ==
 
