@@ -24,8 +24,8 @@
 				<p class="is-style-eyebrow has-accent-color has-text-color has-link-color"><?php echo esc_html__( 'Testimonial', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 				
-				<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.2"},"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"xx-large","fontFamily":"cormorant-garamond"} -->
-				<p class="has-cormorant-garamond-font-family has-xx-large-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.2"><em><?php echo esc_html__( 'Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.', 'suede' ); ?></em></p>
+				<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.2","fontStyle":"normal","fontWeight":"400"},"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"xx-large"} -->
+				<p class="has-xx-large-font-size" style="margin-top:var(--wp--preset--spacing--20);font-style:normal;font-weight:400;line-height:1.2"><em><?php echo esc_html__( 'Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.', 'suede' ); ?></em></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:group {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20","left":"10px"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 				<div class="wp-block-group">

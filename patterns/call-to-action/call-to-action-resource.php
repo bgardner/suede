@@ -18,8 +18,8 @@
 					<!-- wp:paragraph {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|white-50"}}}},"textColor":"white-50"} -->
 					<p class="has-text-align-center is-style-eyebrow has-white-50-color has-text-color has-link-color"><?php echo esc_html__( '2026 Edition', 'suede' ); ?></p>
 					<!-- /wp:paragraph -->
-					<!-- wp:heading {"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"}}},"typography":{"textAlign":"center"},"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"textColor":"base"} -->
-					<h2 class="wp-block-heading has-text-align-center has-base-color has-text-color has-link-color" style="margin-top:var(--wp--preset--spacing--60)"><?php echo esc_html__( 'Place Authority', 'suede' ); ?></h2>
+					<!-- wp:heading {"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"typography":{"textAlign":"center"},"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"textColor":"white"} -->
+					<h2 class="wp-block-heading has-text-align-center has-white-color has-text-color has-link-color" style="margin-top:var(--wp--preset--spacing--60)"><?php echo esc_html__( 'Place Authority', 'suede' ); ?></h2>
 					<!-- /wp:heading -->
 					<!-- wp:separator {"backgroundColor":"accent"} -->
 					<hr class="wp-block-separator has-text-color has-accent-color has-alpha-channel-opacity has-accent-background-color has-background"/>
