@@ -571,7 +571,7 @@
 				"color": {
 					"text": "var(--wp--preset--color--black)"
 				},
-				"css": "a, a:not(.wp-element-button) { text-decoration-thickness: 1px; text-underline-offset: 2px; }",
+				"css": "{ text-decoration-thickness: 1px; text-underline-offset: 2px; }",
 				"typography": {
 					"textDecoration": "underline"
 				},
