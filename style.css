@@ -160,6 +160,43 @@ button,
 	border-radius: 0;
 }
 
+/* Motion
+---------------------------------------- */
+
+/* Animate once on viewport entry */
+
+@media (prefers-reduced-motion: no-preference) {
+
+	@supports (animation-trigger: --suede play-once) and (timeline-trigger: --suede view()) {
+
+		.is-style-fade-in,
+		.is-style-fade-in-up {
+			animation: suede-fade-in var(--suede-motion-slow) var(--suede-motion-ease) both;
+			timeline-trigger: --suede view() entry 25% exit 100%;
+			animation-trigger: --suede play-once;
+		}
+
+		.is-style-fade-in-up {
+			animation-name: suede-fade-in-up;
+		}
+
+	}
+
+}
+
+@keyframes suede-fade-in {
+	from {
+		opacity: 0;
+	}
+}
+
+@keyframes suede-fade-in-up {
+	from {
+		opacity: 0;
+		transform: translateY(var(--suede-motion-distance));
+	}
+}
+
 /* Utilities
 ---------------------------------------- */
 
@@ -207,7 +244,7 @@ button,
 	z-index: 99;
 }
 
-/* Media Queries
+/* Responsive
 ---------------------------------------- */
 
 @media (min-width: 600px) {

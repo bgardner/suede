@@ -16,6 +16,10 @@ function suede_register_block_styles() {
 		'core/cover' => [
 			'zoom' => __( 'Zoom', 'suede' ),
 		],
+		'core/group' => [
+			'fade-in' => __( 'Fade In', 'suede' ),
+			'fade-in-up' => __( 'Fade In Up', 'suede' ),
+		],
 		'core/heading' => [
 			'balanced' => __( 'Balanced', 'suede' ),
 			'eyebrow'  => __( 'Eyebrow', 'suede' ),

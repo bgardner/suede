@@ -52,7 +52,7 @@ Before adding an element, determine whether hierarchy, typography, space, imager
 
 ### Typography
 
-Use **Google Sans ** as the primary typeface for headings, body copy, navigation, and interface elements. Establish hierarchy through scale, weight, spacing, and contrast rather than introducing additional typefaces.
+Use **Google Sans** as the primary typeface for headings, body copy, navigation, and interface elements. Establish hierarchy through scale, weight, spacing, and contrast rather than introducing additional typefaces.
 
 Use **Google Sans Code** as the complementary monospace typeface for code, technical references, metadata, and select interface details. Its use should be purposeful, reinforcing structure and precision without becoming decorative.
 
@@ -86,10 +86,9 @@ Use **Fade Down**, **Fade Up**, **Fade Right**, or **Fade Left** when imagery ne
 
 ### Layout and spacing
 
-Use three maximum widths according to content:
+Use two maximum widths according to content:
 
 * **640px:** Sustained reading and long-form text.
-* **960px:** Focused compositions combining text with supporting media.
 * **1280px:** Broad page compositions, navigation, grids, columns, and substantial imagery.
 
 Treat **1280px** as the primary composition width for page sections, not a requirement that every element fill it. Backgrounds may span the viewport while inner content generally sits within a centered container. Explicitly constrain inner content of full-width blocks, including Cover blocks, to the theme’s wide alignment. Reading copy may retain its 640px measure within a wider composition. Do not constrain multi-column sections to the reading measure.
@@ -156,11 +155,15 @@ When generating imagery, favor grounded color, credible subjects, and tonal qual
 
 ## Motion
 
-Motion should reinforce hierarchy, focus, and interaction without calling attention to itself. Use the existing motion vocabulary to introduce content, clarify interaction, or add depth where appropriate. Do not animate every section automatically.
+Motion should reinforce hierarchy, focus, and interaction without calling attention to itself. Use motion selectively to introduce content, clarify interaction, or add depth. Do not animate every section automatically.
 
-Use **250ms** for quick interface transitions and **500ms** for larger visual movement, with **ease-out** timing. For entrance motion, use a travel distance of approximately **30px**. For image zoom on hover, use a scale of approximately **1.05** and contain the enlargement within the intended image area. Keep this zoom treatment on imagery rather than text or interface controls.
+Use **Fade In** for subtle introductions and **Fade In Up** when directional movement strengthens the composition. Entrance animations should play once as content enters the viewport. Apply motion to groups of related elements to preserve their visual relationships.
 
-Content must remain available if entrance animation does not run. Disable or simplify nonessential movement when reduced motion is requested. Meaning, navigation, and interaction must survive with motion disabled.
+In WordPress, use Suede’s **Fade In** (`is-style-fade-in`) and **Fade In Up** (`is-style-fade-in-up`) block styles on Group blocks. Wrap other blocks in a Group when entrance motion is desired. Preserve the existing CSS-based implementation without introducing JavaScript, custom attributes, or additional animation controls.
+
+Use **250ms** for quick interface transitions and **500ms** for larger visual movement, with **ease-out** timing. For directional entrance motion, use a travel distance of **30px**. For image zoom on hover, use a scale of **1.05** and contain the enlargement within the intended image area. Reserve zoom for imagery.
+
+Treat motion as progressive enhancement. Content must remain immediately visible when animation is unsupported or reduced motion is requested. Meaning, navigation, and interaction must survive with motion disabled.
 
 ## Review
 
