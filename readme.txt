@@ -3,7 +3,7 @@ Contributors: bgardner
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.2
+Stable tag: 0.5
 License: GNU General Public License v3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
