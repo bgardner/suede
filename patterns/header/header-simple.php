@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Header - site title, separator, navigation
+ * Title: Header - site title, navigation
  * Slug: suede/header-simple
  * Categories: suede-header
  * Block Types: core/template-part/header

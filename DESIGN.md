@@ -52,7 +52,7 @@ Before adding an element, determine whether hierarchy, typography, space, imager
 
 ### Typography
 
-Use **Google Sans Flex** as the primary typeface for headings, body copy, navigation, and interface elements. Establish hierarchy through scale, weight, spacing, and contrast rather than introducing additional typefaces.
+Use **Google Sans ** as the primary typeface for headings, body copy, navigation, and interface elements. Establish hierarchy through scale, weight, spacing, and contrast rather than introducing additional typefaces.
 
 Use **Google Sans Code** as the complementary monospace typeface for code, technical references, metadata, and select interface details. Its use should be purposeful, reinforcing structure and precision without becoming decorative.
 
@@ -78,7 +78,7 @@ Apply `-webkit-font-smoothing: antialiased` and `-moz-osx-font-smoothing: graysc
 
 Build primarily with black (`#000000`) and white (`#ffffff`). Use accent gold (`#aa6600`) for emphasis, interaction, rules, borders, and small moments of identity rather than as a dominant field color.
 
-Use opacity variants of black and white (**80%, 60%, 50%, 15%, 10%**) and accent (**80%, 60%, 50%, 20%, 10%**) to establish hierarchy. Prefer tonal variation within the system over unrelated grays or secondary colors. Opacity is a compositional tool, not a guarantee of readable contrast; check the resulting color against its actual background.
+Use opacity variants of black, white, and accent (**80%, 60%, 50%, 15%, 10%**) to establish hierarchy. Prefer tonal variation within the system over unrelated grays or secondary colors. Opacity is a compositional tool, not a guarantee of readable contrast; check the resulting color against its actual background.
 
 Maintain strong contrast for primary and secondary text. Reserve low-contrast tones for nonessential borders, backgrounds, overlays, and subtle depth. Do not assume a muted preset is suitable for text on every surface.
 
@@ -126,7 +126,7 @@ Favor square, direct geometry for buttons, form controls, separators, and primar
 
 Use borders and rules sparingly, typically at **1px**, to define structure. Avoid outlining every content group.
 
-Treat shadows as accents, not ambient decoration. Suede’s shadow vocabulary includes a soft neutral shadow, a solid offset accent shadow, and a subtle offset accent shadow. Use verified project presets when an element needs separation or graphic emphasis. Avoid routine card shadows across the interface.
+Treat shadows as accents, not ambient decoration. Suede’s shadow vocabulary includes two neutral shadows (Soft and Strong) and two offset accent shadows (Solid and Subtle). Use neutral shadows to create separation and depth, and offset accent shadows for graphic emphasis. Use verified project presets and avoid routine card shadows across the interface.
 
 ### Interaction
 

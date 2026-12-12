@@ -13,7 +13,7 @@
 		<h2 class="wp-block-heading has-text-align-center has-xx-large-font-size"><?php echo esc_html__( 'Meet Suede', 'suede' ); ?></h2>
 		<!-- /wp:heading -->
 		<!-- wp:paragraph {"align":"center"} -->
-		<p class="has-text-align-center"><?php echo esc_html__( 'Everything you need to build authority and presence..', 'suede' ); ?></p>
+		<p class="has-text-align-center"><?php echo esc_html__( 'Everything you need to build authority and presence.', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

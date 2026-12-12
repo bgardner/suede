@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Section with text, button
- * Slug: suede/hero-basic-text-button-black
+ * Slug: suede/hero-basic-text-button
  * Categories: suede-hero
  */
 ?>

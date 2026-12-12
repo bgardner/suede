@@ -20,7 +20,6 @@ function suede_register_pattern_categories() {
 		'pricing'        => __( 'Pricing', 'suede' ),
 		'sidebar'        => __( 'Sidebar', 'suede' ),
 		'testimonial'    => __( 'Testimonial', 'suede' ),
-		'theme'          => __( 'Theme', 'suede' ),
 	];
 
 	foreach ( $categories as $slug => $label ) {

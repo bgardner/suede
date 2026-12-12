@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Call to action with text, button
- * Slug: suede/call-to-action-button-contrast
+ * Slug: suede/call-to-action-basic
  * Categories: suede-call-to-action
  */
 ?>

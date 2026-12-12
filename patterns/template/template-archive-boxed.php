@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Archive page with boxed content
- * Slug: suede/template-index-boxed
+ * Slug: suede/template-archive-boxed
  * Template Types: front-page, home, index
  * Inserter: no
  */
