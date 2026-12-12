@@ -2,7 +2,7 @@
 /**
  * Title: Search page with boxed content
  * Slug: suede/template-search-boxed
- * Template Types: archive, author, category, date, tag
+ * Template Types: search
  * Inserter: no
  */
 ?>

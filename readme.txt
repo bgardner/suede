@@ -11,8 +11,6 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 A refined approach to design centered on authority and presence.
 
-Suede is distributed as open-source software under the GPL, but it is offered commercially as a professionally curated and maintained theme.
-
 == Copyright ==
 
 Suede WordPress theme, (C) 2006-2026 Brian Gardner.
@@ -53,4 +51,5 @@ License URL: https://www.gnu.org/licenses/gpl-3.0.html
 sample-avatar.svg
 sample-avatar-white.svg
 sample-image.svg
+sample-image-white.svg
 suede-mark.svg

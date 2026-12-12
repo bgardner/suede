@@ -2,7 +2,7 @@
 /**
  * Title: Archive page with boxed content
  * Slug: suede/template-archive-boxed
- * Template Types: front-page, home, index
+ * Template Types: archive, author, category, date, tag
  * Inserter: no
  */
 ?>

@@ -2,7 +2,6 @@
 /**
  * Title: Stack of posts
  * Slug: suede/posts
- * Categories: suede-posts
  * Inserter: no
  */
 ?>
@@ -23,14 +22,15 @@
 			</article>
 			<!-- /wp:group -->
 		<!-- /wp:post-template -->
-		<!-- wp:group {"layout":{"type":"default"}} -->
-		<div class="wp-block-group">
-			<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
-				<!-- wp:query-pagination-previous /-->
-				<!-- wp:query-pagination-next /-->
-			<!-- /wp:query-pagination -->
-		</div>
-		<!-- /wp:group -->
+		<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
+			<!-- wp:query-pagination-previous /-->
+			<!-- wp:query-pagination-next /-->
+		<!-- /wp:query-pagination -->
+		<!-- wp:query-no-results -->
+			<!-- wp:paragraph -->
+			<p><?php esc_html_e( 'No posts found.', 'suede' ); ?></p>
+			<!-- /wp:paragraph -->
+		<!-- /wp:query-no-results -->
 	</div>
 	<!-- /wp:query -->
 </div>

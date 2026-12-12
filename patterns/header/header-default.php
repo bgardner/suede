@@ -19,7 +19,7 @@
 			<!-- /wp:separator -->
 		</div>
 		<!-- /wp:group -->
-		<!-- wp:navigation {"overlay":"navigation-overlay","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em"}},"fontSize":"xxx-small","layout":{"type":"flex","setCascadingProperties":true}} /-->
+		<!-- wp:navigation {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em"}},"fontSize":"xxx-small","layout":{"type":"flex"}} /-->
 	</div>
 	<!-- /wp:group -->
 </div>
