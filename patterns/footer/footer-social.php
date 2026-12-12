@@ -1,7 +1,7 @@
 <?php
 /**
- * Title: Footer - text, social icons
- * Slug: suede/footer-simple-social
+ * Title: Footer with social icons
+ * Slug: suede/footer-social
  * Categories: suede-footer
  * Block Types: core/template-part/footer
  * Template Types: footer

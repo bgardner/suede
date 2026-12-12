@@ -1,7 +1,7 @@
 <?php
 /**
- * Title: Footer - site title, links
- * Slug: suede/footer-brand
+ * Title: Footer with links
+ * Slug: suede/footer-links
  * Categories: suede-footer
  * Block Types: core/template-part/footer
  * Template Types: footer
