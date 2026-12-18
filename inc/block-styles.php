@@ -28,7 +28,6 @@ function suede_register_block_styles() {
 			'zoom' => __( 'Zoom', 'suede' ),
 		],
 		'core/list' => [
-			'chevron'  => __( 'Chevron', 'suede' ),
 			'no-style' => __( 'No Style', 'suede' ),
 		],
 		'core/paragraph' => [
@@ -45,7 +44,6 @@ function suede_register_block_styles() {
 			'balanced' => __( 'Balanced', 'suede' ),
 		],
 		'core/separator' => [
-			'extended' => __( 'Extended', 'suede' ),
 			'short'    => __( 'Short', 'suede' ),
 		],
 		'core/site-title' => [
@@ -53,7 +51,6 @@ function suede_register_block_styles() {
 		],
 		'core/social-links' => [
 			'outline' => __( 'Outline', 'suede' ),
-			'square'  => __( 'Square', 'suede' ),
 		],
 	];
 

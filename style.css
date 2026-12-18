@@ -98,23 +98,9 @@ button,
 
 /* List */
 
-.wp-block-list.is-style-chevron,
 .wp-block-list.is-style-no-style {
 	list-style: none;
 	padding-left: 0;
-}
-
-.wp-block-list.is-style-chevron li {
-	padding-left: var(--wp--preset--spacing--20);
-	position: relative;
-}
-
-.wp-block-list.is-style-chevron li::before {
-	bottom: 2px;
-	color: var(--wp--preset--color--accent);
-	content: "›";
-	left: 5px;
-	position: absolute;
 }
 
 /* Navigation */
@@ -146,10 +132,6 @@ button,
 
 /* Separator */
 
-.wp-block-separator.is-style-extended {
-	width: 180px;
-}
-
 .wp-block-separator.is-style-short {
 	width: 40px;
 }
@@ -160,10 +142,6 @@ button,
 	background-color: transparent;
 	border: 1px solid currentColor;
 	color: currentColor;
-}
-
-.wp-block-social-links.is-style-square .wp-block-social-link {
-	border-radius: 0;
 }
 
 /* Motion
