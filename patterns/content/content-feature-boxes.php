@@ -21,7 +21,9 @@
 	<div class="wp-block-group alignwide">
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"},"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"layout":{"columnSpan":1,"rowSpan":1}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-white-color has-black-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--40)">
-			<!-- wp:icon {"icon":"suede-icons/suede-mark","align":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"24px"}},"textColor":"accent","ariaLabel":"Suede mark"} /-->
+			<!-- wp:image {"width":"32px","sizeSlug":"full","linkDestination":"none","align":"center"} -->
+			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt="Suede mark"  style="width:32px;height:auto"/></figure>
+			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
 			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
@@ -32,7 +34,9 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"},"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"layout":{"columnSpan":1,"rowSpan":1}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-white-color has-black-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--40)">
-			<!-- wp:icon {"icon":"suede-icons/suede-mark","align":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"24px"}},"textColor":"accent","ariaLabel":"Suede mark"} /-->
+			<!-- wp:image {"width":"32px","sizeSlug":"full","linkDestination":"none","align":"center"} -->
+			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt="Suede mark"  style="width:32px;height:auto"/></figure>
+			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
 			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
@@ -43,7 +47,9 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"},"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"layout":{"columnSpan":1,"rowSpan":1}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-white-color has-black-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--40)">
-			<!-- wp:icon {"icon":"suede-icons/suede-mark","align":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"24px"}},"textColor":"accent","ariaLabel":"Suede mark"} /-->
+			<!-- wp:image {"width":"32px","sizeSlug":"full","linkDestination":"none","align":"center"} -->
+			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt="Suede mark"  style="width:32px;height:auto"/></figure>
+			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
 			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
@@ -54,7 +60,9 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"},"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"layout":{"columnSpan":1,"rowSpan":1}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-white-color has-black-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--40)">
-			<!-- wp:icon {"icon":"suede-icons/suede-mark","align":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"24px"}},"textColor":"accent","ariaLabel":"Suede mark"} /-->
+			<!-- wp:image {"width":"32px","sizeSlug":"full","linkDestination":"none","align":"center"} -->
+			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt="Suede mark"  style="width:32px;height:auto"/></figure>
+			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
 			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
@@ -65,7 +73,9 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"},"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"layout":{"columnSpan":1,"rowSpan":1}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-white-color has-black-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--40)">
-			<!-- wp:icon {"icon":"suede-icons/suede-mark","align":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"24px"}},"textColor":"accent","ariaLabel":"Suede mark"} /-->
+			<!-- wp:image {"width":"32px","sizeSlug":"full","linkDestination":"none","align":"center"} -->
+			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt="Suede mark"  style="width:32px;height:auto"/></figure>
+			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
 			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
@@ -76,7 +86,9 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"},"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"layout":{"columnSpan":1,"rowSpan":1}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-white-color has-black-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--40)">
-			<!-- wp:icon {"icon":"suede-icons/suede-mark","align":"center","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"24px"}},"textColor":"accent","ariaLabel":"Suede mark"} /-->
+			<!-- wp:image {"width":"32px","sizeSlug":"full","linkDestination":"none","align":"center"} -->
+			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt="Suede mark"  style="width:32px;height:auto"/></figure>
+			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
 			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->

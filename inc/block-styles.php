@@ -1,6 +1,6 @@
 <?php
 /**
- * Register block styles and icons.
+ * Register block styles.
  *
  * @package Suede
  */
@@ -70,29 +70,3 @@ function suede_register_block_styles() {
 	}
 }
 add_action( 'init', 'suede_register_block_styles' );
-
-/**
- * Register Suede icons.
- */
-function suede_register_icons() {
-	if ( ! function_exists( 'wp_register_icon_collection' ) || ! function_exists( 'wp_register_icon' ) ) {
-		return;
-	}
-
-	wp_register_icon_collection(
-		'suede-icons',
-		[
-			'label'       => __( 'Suede', 'suede' ),
-			'description' => __( 'Icons provided by Suede.', 'suede' ),
-		]
-	);
-
-	wp_register_icon(
-		'suede-icons/suede-mark',
-		[
-			'label'     => __( 'Suede Mark', 'suede' ),
-			'file_path' => get_theme_file_path( 'assets/icons/suede-mark.svg' ),
-		]
-	);
-}
-add_action( 'init', 'suede_register_icons' );
