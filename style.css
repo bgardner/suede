@@ -53,6 +53,16 @@ button,
 /* Blocks
 ---------------------------------------- */
 
+/* Columns */
+
+@media (max-width: 781px) {
+
+	.wp-block-columns.is-style-column-reverse {
+		flex-direction: column-reverse;
+	}
+
+}
+
 /* Heading, Paragraph, Post Excerpt, Post Title */
 
 .wp-block-heading.is-style-balanced,
@@ -159,7 +169,7 @@ button,
 /* Motion
 ---------------------------------------- */
 
-/* Animate once on viewport entry */
+/* Viewport animations */
 
 @media (prefers-reduced-motion: no-preference) {
 
@@ -191,6 +201,42 @@ button,
 		opacity: 0;
 		transform: translateY(var(--suede-motion-distance));
 	}
+}
+
+/* Scroll reveal */
+
+@media (min-width: 600px) {
+
+	.site-header:has(.scroll-reveal) {
+		position: sticky;
+		top: 0;
+		z-index: 1000;
+	}
+
+}
+
+@media (min-width: 600px) and (prefers-reduced-motion: no-preference) {
+
+	html:has(.site-header .scroll-reveal) {
+		container-name: suede-scroll;
+		container-type: scroll-state;
+	}
+
+	.site-header:has(.scroll-reveal) {
+		transition: transform var(--suede-motion-fast) var(--suede-motion-ease);
+	}
+
+	@container suede-scroll scroll-state(scrolled: bottom) and scroll-state(scrollable: top) {
+		.site-header:has(.scroll-reveal) {
+			transform: translateY(-100%);
+		}
+	}
+
+	.site-header:has(.scroll-reveal):focus-within {
+		transform: none;
+		transition: none;
+	}
+
 }
 
 /* Utilities
@@ -238,54 +284,4 @@ button,
 
 .z-index-positive {
 	z-index: 99;
-}
-
-/* Responsive
----------------------------------------- */
-
-@media (min-width: 600px) {
-
-	/* Header */
-
-	.scroll-reveal .site-header {
-		position: sticky;
-		top: 0;
-		transition: transform var(--suede-motion-slow) var(--suede-motion-ease);
-		z-index: 1000;
-	}
-
-	.scroll-reveal body.scroll-down .site-header {
-		transform: translateY(-100%);
-	}
-
-	.scroll-reveal body.scroll-up .site-header {
-		transform: translateY(0);
-	}
-
-	/* Reveal header on focus */
-
-	.scroll-reveal body .site-header:focus-within {
-		transform: none;
-		transition: none;
-	}
-
-}
-
-@media (min-width: 600px) and (prefers-reduced-motion: reduce) {
-
-	.scroll-reveal .site-header {
-		transform: none !important;
-		transition: none !important;
-	}
-
-}
-
-@media (max-width: 781px) {
-
-	/* Columns */
-
-	.wp-block-columns.is-style-column-reverse {
-		flex-direction: column-reverse;
-	}
-
 }

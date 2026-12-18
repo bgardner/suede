@@ -45,17 +45,3 @@ function suede_enqueue_style_sheet() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'suede_enqueue_style_sheet' );
-
-/**
- * Enqueue scroll reveal script.
- */
-function suede_enqueue_scroll_script() {
-	wp_enqueue_script(
-		'suede-scroll',
-		get_template_directory_uri() . '/assets/js/scroll.js',
-		[],
-		suede_version(),
-		true
-	);
-}
-add_action( 'wp_enqueue_scripts', 'suede_enqueue_scroll_script' );
