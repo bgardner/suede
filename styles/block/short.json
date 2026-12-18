@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Short",
+	"slug": "short",
+	"blockTypes": [
+		"core/separator"
+	],
+	"styles": {
+		"css": "width: 40px;"
+	}
+}

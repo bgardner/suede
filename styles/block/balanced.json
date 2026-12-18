@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Balanced",
+	"slug": "balanced",
+	"blockTypes": [
+		"core/heading",
+		"core/paragraph",
+		"core/post-excerpt",
+		"core/post-title"
+	],
+	"styles": {
+		"css": "text-wrap: balance;"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Zoom",
+	"slug": "zoom",
+	"blockTypes": [
+		"core/cover",
+		"core/image",
+		"core/post-featured-image"
+	],
+	"styles": {
+		"css": "overflow: hidden; & img { transition: transform var(--suede-motion-slow) var(--suede-motion-ease); } &:hover img { transform: scale(var(--suede-motion-scale)); }"
+	}
+}

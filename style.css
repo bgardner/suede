@@ -25,6 +25,13 @@ Tags: block-patterns, block-styles, custom-colors, custom-logo, editor-style, fu
 	--suede-motion-slow: 0.5s;
 }
 
+@media (prefers-reduced-motion: reduce) {
+	:root {
+		--suede-motion-scale: 1;
+		--suede-motion-slow: 0s;
+	}
+}
+
 @media (prefers-reduced-motion: no-preference) {
 	html {
 		scroll-behavior: smooth;
@@ -53,56 +60,6 @@ button,
 /* Blocks
 ---------------------------------------- */
 
-/* Columns */
-
-@media (max-width: 781px) {
-
-	.wp-block-columns.is-style-column-reverse {
-		flex-direction: column-reverse;
-	}
-
-}
-
-/* Heading, Paragraph, Post Excerpt, Post Title */
-
-.wp-block-heading.is-style-balanced,
-.wp-block-paragraph.is-style-balanced,
-.wp-block-post-excerpt.is-style-balanced,
-.wp-block-post-title.is-style-balanced {
-	text-wrap: balance;
-}
-
-/* Cover, Image, Post Featured Image */
-
-.wp-block-cover.is-style-zoom,
-.wp-block-image.is-style-zoom,
-.wp-block-post-featured-image.is-style-zoom {
-	overflow: hidden;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-
-	.wp-block-cover.is-style-zoom img,
-	.wp-block-image.is-style-zoom img,
-	.wp-block-post-featured-image.is-style-zoom img {
-		transition: transform var(--suede-motion-slow) var(--suede-motion-ease);
-	}
-
-	.wp-block-cover.is-style-zoom:hover img,
-	.wp-block-image.is-style-zoom:hover img,
-	.wp-block-post-featured-image.is-style-zoom:hover img {
-		transform: scale(var(--suede-motion-scale));
-	}
-
-}
-
-/* List */
-
-.wp-block-list.is-style-no-style {
-	list-style: none;
-	padding-left: 0;
-}
-
 /* Navigation */
 
 .wp-block-navigation__responsive-container-open,
@@ -130,20 +87,6 @@ button,
 	padding: 5px 10px !important;
 }
 
-/* Separator */
-
-.wp-block-separator.is-style-short {
-	width: 40px;
-}
-
-/* Social Links */
-
-.wp-block-social-links.is-style-outline li.wp-block-social-link {
-	background-color: transparent;
-	border: 1px solid currentColor;
-	color: currentColor;
-}
-
 /* Motion
 ---------------------------------------- */
 
@@ -153,15 +96,9 @@ button,
 
 	@supports (animation-trigger: --suede play-once) and (timeline-trigger: --suede view()) {
 
-		.is-style-fade-in,
-		.is-style-fade-in-up {
-			animation: suede-fade-in var(--suede-motion-slow) var(--suede-motion-ease) both;
-			timeline-trigger: --suede view() entry 25% exit 100%;
-			animation-trigger: --suede play-once;
-		}
-
-		.is-style-fade-in-up {
-			animation-name: suede-fade-in-up;
+		:root {
+			--suede-motion-fade-in: suede-fade-in var(--suede-motion-slow) var(--suede-motion-ease) both;
+			--suede-motion-fade-in-up: suede-fade-in-up var(--suede-motion-slow) var(--suede-motion-ease) both;
 		}
 
 	}

@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Fade In",
+	"slug": "fade-in",
+	"blockTypes": [
+		"core/group"
+	],
+	"styles": {
+		"css": "animation: var(--suede-motion-fade-in, none); timeline-trigger: --suede view() entry 25% exit 100%; animation-trigger: --suede play-once;"
+	}
+}

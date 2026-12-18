@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Reverse",
+	"slug": "column-reverse",
+	"blockTypes": [
+		"core/columns"
+	],
+	"styles": {
+		"@tablet": {
+			"css": "flex-direction: column-reverse;"
+		},
+		"@mobile": {
+			"css": "flex-direction: column-reverse;"
+		}
+	}
+}
