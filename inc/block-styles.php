@@ -10,60 +10,52 @@
  */
 function suede_register_block_styles() {
 	$block_styles = [
-		'core/columns' => [
-			'column-reverse' => __( 'Reverse', 'suede' ),
+		'balanced' => [
+			'label'  => __( 'Balanced', 'suede' ),
+			'blocks' => [ 'core/heading', 'core/paragraph', 'core/post-excerpt', 'core/post-title' ],
 		],
-		'core/cover' => [
-			'zoom' => __( 'Zoom', 'suede' ),
+		'column-reverse' => [
+			'label'  => __( 'Reverse', 'suede' ),
+			'blocks' => [ 'core/columns' ],
 		],
-		'core/group' => [
-			'fade-in'    => __( 'Fade In', 'suede' ),
-			'fade-in-up' => __( 'Fade In Up', 'suede' ),
+		'eyebrow' => [
+			'label'  => __( 'Eyebrow', 'suede' ),
+			'blocks' => [ 'core/heading', 'core/paragraph', 'core/site-title' ],
 		],
-		'core/heading' => [
-			'balanced' => __( 'Balanced', 'suede' ),
-			'eyebrow'  => __( 'Eyebrow', 'suede' ),
+		'fade-in' => [
+			'label'  => __( 'Fade In', 'suede' ),
+			'blocks' => [ 'core/group' ],
 		],
-		'core/image' => [
-			'zoom' => __( 'Zoom', 'suede' ),
+		'fade-in-up' => [
+			'label'  => __( 'Fade In Up', 'suede' ),
+			'blocks' => [ 'core/group' ],
 		],
-		'core/list' => [
-			'no-style' => __( 'No Style', 'suede' ),
+		'no-style' => [
+			'label'  => __( 'No Style', 'suede' ),
+			'blocks' => [ 'core/list' ],
 		],
-		'core/paragraph' => [
-			'balanced' => __( 'Balanced', 'suede' ),
-			'eyebrow'  => __( 'Eyebrow', 'suede' ),
+		'outline' => [
+			'label'  => __( 'Outline', 'suede' ),
+			'blocks' => [ 'core/social-links' ],
 		],
-		'core/post-excerpt' => [
-			'balanced' => __( 'Balanced', 'suede' ),
+		'short' => [
+			'label'  => __( 'Short', 'suede' ),
+			'blocks' => [ 'core/separator' ],
 		],
-		'core/post-featured-image' => [
-			'zoom' => __( 'Zoom', 'suede' ),
-		],
-		'core/post-title' => [
-			'balanced' => __( 'Balanced', 'suede' ),
-		],
-		'core/separator' => [
-			'short'    => __( 'Short', 'suede' ),
-		],
-		'core/site-title' => [
-			'eyebrow' => __( 'Eyebrow', 'suede' ),
-		],
-		'core/social-links' => [
-			'outline' => __( 'Outline', 'suede' ),
+		'zoom' => [
+			'label'  => __( 'Zoom', 'suede' ),
+			'blocks' => [ 'core/cover', 'core/image', 'core/post-featured-image' ],
 		],
 	];
 
-	foreach ( $block_styles as $block => $styles ) {
-		foreach ( $styles as $name => $label ) {
-			register_block_style(
-				$block,
-				[
-					'name'  => $name,
-					'label' => $label,
-				]
-			);
-		}
+	foreach ( $block_styles as $name => $style ) {
+		register_block_style(
+			$style['blocks'],
+			[
+				'name'  => $name,
+				'label' => $style['label'],
+			]
+		);
 	}
 }
 add_action( 'init', 'suede_register_block_styles' );
