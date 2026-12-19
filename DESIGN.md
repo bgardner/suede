@@ -163,6 +163,8 @@ In WordPress, use Suede’s **Fade In** (`is-style-fade-in`) and **Fade In Up** 
 
 Use **250ms** for quick interface transitions and **500ms** for larger visual movement, with **ease-out** timing. For directional entrance motion, use a travel distance of **30px**. For image zoom on hover, use a scale of **1.05** and contain the enlargement within the intended image area. Reserve zoom for imagery.
 
+Scroll reveal is enabled by default in supporting desktop browsers. Add no-scroll-reveal to the Group inside the header template part to disable it.
+
 Treat motion as progressive enhancement. Content must remain immediately visible when animation is unsupported or reduced motion is requested. Meaning, navigation, and interaction must survive with motion disabled.
 
 ## Review
