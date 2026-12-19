@@ -264,16 +264,6 @@
 					"fontSize": "var(--wp--preset--font-size--xx-small)"
 				}
 			},
-			"core/cover": {
-				"spacing": {
-					"padding": {
-						"top": "var(--wp--preset--spacing--40)",
-						"right": "var(--wp--preset--spacing--40)",
-						"bottom": "var(--wp--preset--spacing--40)",
-						"left": "var(--wp--preset--spacing--40)"
-					}
-				}
-			},
 			"core/list": {
 				"css": "{ padding-inline-start: var(--wp--preset--spacing--20); }"
 			},
