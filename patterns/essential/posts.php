@@ -18,7 +18,9 @@
 					<!-- wp:pattern {"slug":"suede/post-meta"} /-->
 				</header>
 				<!-- /wp:group -->
-				<!-- wp:post-excerpt {"moreText":"Read more"} /-->
+				<!-- wp:post-excerpt <?php echo serialize_block_attributes( [
+					'moreText' => __( 'Read more', 'suede' ),
+				] ); ?> /-->
 			</article>
 			<!-- /wp:group -->
 		<!-- /wp:post-template -->
