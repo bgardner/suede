@@ -11,8 +11,8 @@
 	<div class="wp-block-columns alignwide">
 	<!-- wp:column -->
 	<div class="wp-block-column">
-		<!-- wp:heading {"fontSize":"xxx-large"} -->
-		<h2 class="wp-block-heading has-xxx-large-font-size"><?php echo esc_html__( 'FAQs', 'suede' ); ?></h2>
+		<!-- wp:heading {"fontSize":"xx-large"} -->
+		<h2 class="wp-block-heading has-xx-large-font-size"><?php echo esc_html__( 'FAQs', 'suede' ); ?></h2>
 		<!-- /wp:heading -->
 		<!-- wp:paragraph -->
 		<p><?php echo esc_html__( 'We want to revolutionize how beautiful WordPress websites are made by embracing the power and flexibility of block-based design. Our approach transcends conventional standards and provides an innovative canvas where creativity knows no bounds.', 'suede' ); ?></p>

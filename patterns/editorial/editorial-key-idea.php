@@ -10,8 +10,8 @@
 	<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 	<p class="is-style-eyebrow"><?php echo esc_html__( 'Key Idea', 'suede' ); ?></p>
 	<!-- /wp:paragraph -->
-	<!-- wp:paragraph {"fontSize":"small"} -->
-	<p class="has-small-font-size"><?php echo esc_html__( 'Authority and presence are rarely the result of a defining moment. They’re built through clarity, consistency, and thoughtful experiences.', 'suede' ); ?></p>
+	<!-- wp:paragraph {"fontSize":"x-small"} -->
+	<p class="has-x-small-font-size"><?php echo esc_html__( 'Authority and presence are rarely the result of a defining moment. They’re built through clarity, consistency, and thoughtful experiences.', 'suede' ); ?></p>
 	<!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

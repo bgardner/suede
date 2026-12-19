@@ -12,7 +12,7 @@
 	<!-- wp:group {"align":"wide","layout":{"type":"flex","justifyContent":"space-between"}} -->
 	<div class="wp-block-group alignwide">
 		<!-- wp:site-title {"level":0} /-->
-		<!-- wp:navigation {"overlay":"navigation-overlay","style":{"typography":{"fontWeight":"500"}},"fontSize":"x-small","layout":{"type":"flex"}} /-->
+		<!-- wp:navigation {"overlay":"navigation-overlay","style":{"typography":{"fontWeight":"500"}},"fontSize":"xx-small","layout":{"type":"flex"}} /-->
 	</div>
 	<!-- /wp:group -->
 </div>

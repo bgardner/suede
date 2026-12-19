@@ -12,14 +12,14 @@
 		<!-- wp:image {"width":"60px","sizeSlug":"full","linkDestination":"none","align":"center"} -->
 		<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/quote-bottom.svg'; ?>" alt="" style="width:60px"/></figure>
 		<!-- /wp:image -->
-		<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center","lineHeight":"1.25"}},"fontSize":"xx-large"} -->
-		<p class="has-text-align-center is-style-balanced has-xx-large-font-size" style="line-height:1.25"><?php echo esc_html__( 'Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.', 'suede' ); ?></p>
+		<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center","lineHeight":"1.25"}},"fontSize":"x-large"} -->
+		<p class="has-text-align-center is-style-balanced has-x-large-font-size" style="line-height:1.25"><?php echo esc_html__( 'Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
-		<!-- wp:paragraph {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontStyle":"normal","fontWeight":"500","textAlign":"center"}},"fontSize":"small"} -->
-		<p class="has-text-align-center has-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
+		<!-- wp:paragraph {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontStyle":"normal","fontWeight":"500","textAlign":"center"}},"fontSize":"x-small"} -->
+		<p class="has-text-align-center has-x-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
-		<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-		<p class="has-text-align-center has-x-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
+		<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"xx-small"} -->
+		<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->
@@ -33,11 +33,11 @@
 			<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center"}}} -->
 			<p class="has-text-align-center is-style-balanced"><?php echo esc_html__( 'Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
-			<!-- wp:paragraph {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontStyle":"normal","fontWeight":"500","textAlign":"center"}},"fontSize":"small"} -->
-			<p class="has-text-align-center has-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
+			<!-- wp:paragraph {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontStyle":"normal","fontWeight":"500","textAlign":"center"}},"fontSize":"x-small"} -->
+			<p class="has-text-align-center has-x-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
-			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<p class="has-text-align-center has-x-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
+			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"xx-small"} -->
+			<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -49,11 +49,11 @@
 			<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center"}}} -->
 			<p class="has-text-align-center is-style-balanced"><?php echo esc_html__( 'Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
-			<!-- wp:paragraph {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontStyle":"normal","fontWeight":"500","textAlign":"center"}},"fontSize":"small"} -->
-			<p class="has-text-align-center has-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
+			<!-- wp:paragraph {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontStyle":"normal","fontWeight":"500","textAlign":"center"}},"fontSize":"x-small"} -->
+			<p class="has-text-align-center has-x-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
-			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<p class="has-text-align-center has-x-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
+			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"xx-small"} -->
+			<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->

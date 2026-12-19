@@ -15,9 +15,9 @@
 		<div class="wp-block-cover has-white-color has-text-color has-link-color" style="padding-top:0;padding-bottom:var(--wp--preset--spacing--100);min-height:400px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim has-background-gradient has-fade-down-gradient-background"></span><div class="wp-block-cover__inner-container">
 			<!-- wp:group {"tagName":"header","align":"wide","className":"entry-header","style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"constrained","contentSize":"800px"}} -->
 			<header class="wp-block-group alignwide entry-header">
-				<!-- wp:post-title {"textAlign":"center","level":1,"className":"is-style-balanced","fontSize":"xxx-large"} /-->
-				<!-- wp:group {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"blockGap":"5px"}},"fontSize":"small"} -->
-				<div class="wp-block-group has-small-font-size">
+				<!-- wp:post-title {"textAlign":"center","level":1,"className":"is-style-balanced","fontSize":"xx-large"} /-->
+				<!-- wp:group {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"blockGap":"5px"}},"fontSize":"x-small"} -->
+				<div class="wp-block-group has-x-small-font-size">
 					<!-- wp:post-date /-->
 					<!-- wp:paragraph -->
 					<p>·</p>

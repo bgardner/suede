@@ -13,13 +13,13 @@
 	<div class="wp-block-group alignwide">
 		<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 		<div class="wp-block-group">
-			<!-- wp:site-title {"level":0,"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em"}},"fontSize":"small"} /-->
+			<!-- wp:site-title {"level":0,"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em"}},"fontSize":"x-small"} /-->
 			<!-- wp:separator {"backgroundColor":"accent"} -->
 			<hr class="wp-block-separator has-text-color has-accent-color has-alpha-channel-opacity has-accent-background-color has-background"/>
 			<!-- /wp:separator -->
 		</div>
 		<!-- /wp:group -->
-		<!-- wp:navigation {"overlay":"navigation-overlay","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontWeight":"500"}},"fontSize":"xx-small","layout":{"type":"flex"}} /-->
+		<!-- wp:navigation {"overlay":"navigation-overlay","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontWeight":"500"}},"fontSize":"xxx-small","layout":{"type":"flex"}} /-->
 	</div>
 	<!-- /wp:group -->
 </div>
