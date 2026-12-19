@@ -1,6 +1,10 @@
 {
-	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
 	"version": 3,
+	"customTemplates": [
+		{ "name": "blank", "postTypes": [ "page", "post" ], "title": "Blank" },
+		{ "name": "no-title", "postTypes": [ "page", "post" ], "title": "No Title" }
+	],
 	"settings": {
 		"appearanceTools": true,
 		"blocks": {
@@ -274,11 +278,7 @@
 				}
 			},
 			"core/list": {
-				"spacing": {
-					"padding": {
-						"left": "var(--wp--preset--spacing--20)"
-					}
-				}
+				"css": "{ padding-inline-start: var(--wp--preset--spacing--20); }"
 			},
 			"core/navigation": {
 				"css": "& .wp-block-navigation-item:hover { color: var(--wp--preset--color--accent); }",
@@ -298,7 +298,7 @@
 				"elements": {
 					"link": {
 						"color": {
-							"text": "var(--wp--preset--color--black)"
+							"text": "currentColor"
 						},
 						":hover": {
 							"color": {
@@ -379,7 +379,7 @@
 				}
 			},
 			"core/search": {
-				"css": "& .wp-block-search__input, .wp-element-button { padding: 10px 20px; } & .wp-block-search__input { border-color: var(--wp--preset--color--black); }"
+				"css": "& .wp-block-search__input, & .wp-element-button { padding: 10px 15px; }"
 			},
 			"core/separator": {
 				"border": {
@@ -419,20 +419,13 @@
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--small)"
 				}
-			},
-			"core/template-part": {
-				"spacing": {
-					"margin": {
-						"top": "0 !important"
-					}
-				}
 			}
 		},
 		"color": {
 			"background": "var(--wp--preset--color--white)",
 			"text": "var(--wp--preset--color--black)"
 		},
-		"css": "body { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; } ::placeholder { opacity: 0.6; } ::selection { background-color: var(--wp--preset--color--accent); color: var(--wp--preset--color--white); }",
+		"css": "body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; } ::placeholder { opacity: 0.6; } .wp-site-blocks > footer { margin-block-start: 0; }",
 		"elements": {
 			"button": {
 				"border": {
@@ -560,10 +553,10 @@
 				"css": "{ box-sizing: border-box; width: 100%; }",
 				"spacing": {
 					"padding": {
-						"top": "5px",
-						"right": "10px",
-						"bottom": "5px",
-						"left": "10px"
+						"top": "10px",
+						"right": "15px",
+						"bottom": "10px",
+						"left": "15px"
 					}
 				},
 				":focus-visible": {
@@ -598,8 +591,7 @@
 				"typography": {
 					"fontFamily": "inherit",
 					"fontSize": "var(--wp--preset--font-size--x-small)",
-					"fontWeight": "inherit",
-					"lineHeight": "var(--wp--custom--line-height--large)"
+					"fontWeight": "inherit"
 				},
 				":focus-visible": {
 					"outline": {
@@ -640,9 +632,5 @@
 		{ "area": "header", "name": "header", "title": "Header" },
 		{ "area": "footer", "name": "footer", "title": "Footer" },
 		{ "area": "navigation-overlay", "name": "navigation-overlay", "title": "Navigation Overlay" }
-	],
-	"customTemplates": [
-		{ "name": "blank", "postTypes": [ "page", "post" ], "title": "Blank" },
-		{ "name": "no-title", "postTypes": [ "page", "post" ], "title": "No Title" }
 	]
 }
