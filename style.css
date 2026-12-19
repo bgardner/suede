@@ -3,7 +3,7 @@ Theme Name: Suede
 Theme URI: https://briangardner.com/suede/
 Author: Brian Gardner
 Author URI: https://briangardner.com/
-Description: A refined approach to design centered on authority and presence.
+Description: A refined WordPress block theme for creative design and AI-assisted development.
 Version: 0.5
 Requires at least: 7.2
 Tested up to: 7.2
@@ -28,6 +28,7 @@ Tags: block-patterns, block-styles, custom-colors, custom-logo, editor-style, fu
 @media (prefers-reduced-motion: reduce) {
 	:root {
 		--suede-motion-scale: 1;
+		--suede-motion-fast: 0s;
 		--suede-motion-slow: 0s;
 	}
 }
