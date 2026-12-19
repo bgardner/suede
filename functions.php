@@ -9,6 +9,19 @@
  */
 
 /**
+ * Get the current theme version.
+ */
+function suede_version() {
+	static $version;
+
+	if ( ! $version ) {
+		$version = wp_get_theme( get_template() )->get( 'Version' );
+	}
+
+	return $version;
+}
+
+/**
  * Initialize theme setup.
  */
 function suede_setup() {
@@ -26,7 +39,7 @@ function suede_enqueue_style_sheet() {
 		'suede',
 		get_template_directory_uri() . '/style.css',
 		[],
-		wp_get_theme( get_template() )->get( 'Version' )
+		suede_version()
 	);
 }
 add_action( 'wp_enqueue_scripts', 'suede_enqueue_style_sheet' );
