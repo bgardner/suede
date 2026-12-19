@@ -9,8 +9,8 @@
 <div class="wp-block-group alignfull" style="margin-top:0;padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
 	<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"constrained"}} -->
 	<div class="wp-block-group">
-		<!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"xxx-large"} -->
-		<h2 class="wp-block-heading has-text-align-center has-xxx-large-font-size"><?php echo esc_html__( 'Three tiers.', 'suede' ); ?><br><?php echo esc_html__( 'Zero compromises.', 'suede' ); ?></h2>
+		<!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"display"} -->
+		<h2 class="wp-block-heading has-text-align-center has-display-font-size"><?php echo esc_html__( 'Three tiers.', 'suede' ); ?><br><?php echo esc_html__( 'Zero compromises.', 'suede' ); ?></h2>
 		<!-- /wp:heading -->
 		<!-- wp:group {"layout":{"type":"default"}} -->
 		<div class="wp-block-group">
@@ -34,18 +34,18 @@
 					<!-- /wp:paragraph -->
 					<!-- wp:group {"style":{"spacing":{"blockGap":"5px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"left","verticalAlignment":"bottom"}} -->
 					<div class="wp-block-group">
-						<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1","textAlign":"center"}},"fontSize":"x-large"} -->
-						<p class="has-text-align-center has-x-large-font-size" style="line-height:1">$95</p>
+						<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1","textAlign":"center"}},"fontSize":"xx-large"} -->
+						<p class="has-text-align-center has-xx-large-font-size" style="line-height:1">$95</p>
 						<!-- /wp:paragraph -->
-						<!-- wp:paragraph {"fontSize":"x-small"} -->
-						<p class="has-x-small-font-size">/ <?php echo esc_html__( 'year', 'suede' ); ?></p>
+						<!-- wp:paragraph {"fontSize":"small"} -->
+						<p class="has-small-font-size">/ <?php echo esc_html__( 'year', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 				</div>
 				<!-- /wp:group -->
-				<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
-				<p class="has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.5"><?php echo esc_html__( 'An annual investment in a theme which builds authority and presence.', 'suede' ); ?></p>
+				<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"small"} -->
+				<p class="has-small-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.5"><?php echo esc_html__( 'An annual investment in a theme which builds authority and presence.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
@@ -105,18 +105,18 @@
 					<!-- /wp:paragraph -->
 					<!-- wp:group {"style":{"spacing":{"blockGap":"5px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"left","verticalAlignment":"bottom"}} -->
 					<div class="wp-block-group">
-						<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1","textAlign":"center"}},"fontSize":"x-large"} -->
-						<p class="has-text-align-center has-x-large-font-size" style="line-height:1">$295</p>
+						<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1","textAlign":"center"}},"fontSize":"xx-large"} -->
+						<p class="has-text-align-center has-xx-large-font-size" style="line-height:1">$295</p>
 						<!-- /wp:paragraph -->
-						<!-- wp:paragraph {"fontSize":"x-small"} -->
-						<p class="has-x-small-font-size">/ <?php echo esc_html__( 'once', 'suede' ); ?></p>
+						<!-- wp:paragraph {"fontSize":"small"} -->
+						<p class="has-small-font-size">/ <?php echo esc_html__( 'once', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 				</div>
 				<!-- /wp:group -->
-				<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.5"},"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"x-small"} -->
-				<p class="has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.5"><?php echo esc_html__( 'A one-time investment in a theme which builds authority and presence.', 'suede' ); ?></p>
+				<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.5"},"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"small"} -->
+				<p class="has-small-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.5"><?php echo esc_html__( 'A one-time investment in a theme which builds authority and presence.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
@@ -176,18 +176,18 @@
 					<!-- /wp:paragraph -->
 					<!-- wp:group {"style":{"spacing":{"blockGap":"5px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"left","verticalAlignment":"bottom"}} -->
 					<div class="wp-block-group">
-						<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1","textAlign":"center"}},"fontSize":"x-large"} -->
-						<p class="has-text-align-center has-x-large-font-size" style="line-height:1">$195</p>
+						<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1","textAlign":"center"}},"fontSize":"xx-large"} -->
+						<p class="has-text-align-center has-xx-large-font-size" style="line-height:1">$195</p>
 						<!-- /wp:paragraph -->
-						<!-- wp:paragraph {"fontSize":"x-small"} -->
-						<p class="has-x-small-font-size">/ <?php echo esc_html__( 'year', 'suede' ); ?></p>
+						<!-- wp:paragraph {"fontSize":"small"} -->
+						<p class="has-small-font-size">/ <?php echo esc_html__( 'year', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 				</div>
 				<!-- /wp:group -->
-				<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
-				<p class="has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.5"><?php echo esc_html__( 'An annual investment in a theme which builds authority and presence.', 'suede' ); ?></p>
+				<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"small"} -->
+				<p class="has-small-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.5"><?php echo esc_html__( 'An annual investment in a theme which builds authority and presence.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
@@ -240,11 +240,11 @@
 	<!-- /wp:columns -->
 	<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
 	<div class="wp-block-group">
-		<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500","textAlign":"center","lineHeight":"1.25"}},"fontSize":"x-large"} -->
-		<p class="has-text-align-center has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.25"><?php echo esc_html__( 'Buy with confidence.', 'suede' ); ?></p>
+		<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500","textAlign":"center","lineHeight":"1.25"}},"fontSize":"xx-large"} -->
+		<p class="has-text-align-center has-xx-large-font-size" style="font-style:normal;font-weight:500;line-height:1.25"><?php echo esc_html__( 'Buy with confidence.', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
-		<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-		<p class="has-text-align-center has-x-small-font-size"><?php echo esc_html__( '7-day money-back guarantee. If it’s not right, we’ll refund you.', 'suede' ); ?></p>
+		<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
+		<p class="has-text-align-center has-small-font-size"><?php echo esc_html__( '7-day money-back guarantee. If it’s not right, we’ll refund you.', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

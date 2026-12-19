@@ -26,11 +26,11 @@
 					<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--30)">
 						<!-- wp:group {"tagName":"header","style":{"spacing":{"blockGap":"5px"}},"className":"entry-header","layout":{"type":"default"}} -->
 						<header class="wp-block-group entry-header">
-							<!-- wp:post-title {"isLink":true,"fontSize":"medium"} /-->
+							<!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
 							<!-- wp:pattern {"slug":"suede/post-meta"} /-->
 						</header>
 						<!-- /wp:group -->
-						<!-- wp:post-excerpt {"moreText":<?php echo wp_json_encode( __( 'Read more →', 'suede' ), JSON_HEX_TAG ); ?>,"excerptLength":20,"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"x-small"} /-->
+						<!-- wp:post-excerpt {"moreText":<?php echo wp_json_encode( __( 'Read more →', 'suede' ), JSON_HEX_TAG ); ?>,"excerptLength":20,"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"small"} /-->
 					</div>
 					<!-- /wp:group -->
 				</article>

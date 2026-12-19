@@ -14,8 +14,8 @@
 		<!-- /wp:image -->
 		<!-- wp:group {"style":{"spacing":{"blockGap":"5px","margin":{"top":"var:preset|spacing|20"}}},"layout":{"type":"constrained"}} -->
 		<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--20)">
-			<!-- wp:heading {"textAlign":"center","level":1,"className":"wp-block-heading","fontSize":"large"} -->
-			<h1 class="wp-block-heading has-text-align-center has-large-font-size"><?php echo esc_html__( 'Your Name', 'suede' ); ?></h1>
+			<!-- wp:heading {"textAlign":"center","level":1,"className":"wp-block-heading","fontSize":"x-large"} -->
+			<h1 class="wp-block-heading has-text-align-center has-x-large-font-size"><?php echo esc_html__( 'Your Name', 'suede' ); ?></h1>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|black-60"}}}},"textColor":"black-60"} -->
 			<p class="has-text-align-center has-black-60-color has-text-color has-link-color"><?php echo esc_html__( 'A little something about yourself.', 'suede' ); ?></p>
@@ -47,8 +47,8 @@
 			<!-- wp:social-link {"url":"https://www.facebook.com/","service":"facebook"} /-->
 		</ul>
 		<!-- /wp:social-links -->
-		<!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"fontSize":"x-small"} -->
-		<p class="has-text-align-center has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--60)"><a href="https://briangardner.com/suede/"><?php echo esc_html__( 'Designed with Suede', 'suede' ); ?></a></p>
+		<!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"fontSize":"small"} -->
+		<p class="has-text-align-center has-small-font-size" style="margin-top:var(--wp--preset--spacing--60)"><a href="https://briangardner.com/suede/"><?php echo esc_html__( 'Designed with Suede', 'suede' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

@@ -25,8 +25,8 @@
 				<!-- wp:paragraph {"className":"is-style-eyebrow","style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white"} -->
 				<p class="is-style-eyebrow has-white-color has-text-color has-link-color"><?php echo esc_html__( 'Perspective', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:paragraph {"textColor":"white-50","fontSize":"x-small"} -->
-				<p class="has-white-50-color has-text-color has-x-small-font-size"><?php echo esc_html__( 'Small design decisions often lead to meaningful results.', 'suede' ); ?></p>
+				<!-- wp:paragraph {"textColor":"white-50","fontSize":"small"} -->
+				<p class="has-white-50-color has-text-color has-small-font-size"><?php echo esc_html__( 'Small design decisions often lead to meaningful results.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->

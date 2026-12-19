@@ -10,8 +10,8 @@
 	<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
 	<p class="has-text-align-center">★ ★ ★ ★ ★</p>
 	<!-- /wp:paragraph -->
-	<!-- wp:paragraph {"align":"center","className":"is-style-balanced","style":{"spacing":{"margin":{"top":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1.5"}},"fontSize":"small"} -->
-	<p class="has-text-align-center is-style-balanced has-small-font-size" style="margin-top:var(--wp--preset--spacing--10);line-height:1.5"><?php echo esc_html__( '“Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.”', 'suede' ); ?></p>
+	<!-- wp:paragraph {"align":"center","className":"is-style-balanced","style":{"spacing":{"margin":{"top":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1.5"}},"fontSize":"medium"} -->
+	<p class="has-text-align-center is-style-balanced has-medium-font-size" style="margin-top:var(--wp--preset--spacing--10);line-height:1.5"><?php echo esc_html__( '“Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.”', 'suede' ); ?></p>
 	<!-- /wp:paragraph -->
 	<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
 	<div class="wp-block-group">
