@@ -313,13 +313,13 @@
 					"background": "var(--wp--preset--color--black)",
 					"text": "var(--wp--preset--color--white)"
 				},
-				"css": "{ overflow-x: scroll; tab-size: 4; white-space: pre !important; }",
+				"css": "{ overflow-x: auto; tab-size: 4; white-space: pre !important; }",
 				"spacing": {
 					"padding": {
-						"top": "var(--wp--preset--spacing--40)",
-						"right": "var(--wp--preset--spacing--40)",
-						"bottom": "var(--wp--preset--spacing--40)",
-						"left": "var(--wp--preset--spacing--40)"
+						"top": "var(--wp--preset--spacing--30)",
+						"right": "var(--wp--preset--spacing--30)",
+						"bottom": "var(--wp--preset--spacing--30)",
+						"left": "var(--wp--preset--spacing--30)"
 					}
 				},
 				"typography": {
