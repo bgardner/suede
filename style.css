@@ -127,6 +127,12 @@ button,
 /* Utilities
 ---------------------------------------- */
 
+/* Height */
+
+.full-height {
+	height: 100%;
+}
+
 /* Overflow */
 
 .overflow-hidden {
@@ -147,6 +153,12 @@ button,
 
 .no-underline {
 	text-decoration: none;
+}
+
+/* Wrap */
+
+.no-wrap {
+	white-space: nowrap;
 }
 
 /* Z-index */
