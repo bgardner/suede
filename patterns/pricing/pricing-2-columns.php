@@ -7,7 +7,7 @@
 ?>
 <!-- wp:group {"metadata":{"name":"Pricing"},"align":"full","style":{"spacing":{"margin":{"top":"0"},"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained","wideSize":"840px"}} -->
 <div class="wp-block-group alignfull" style="margin-top:0;padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
-	<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"constrained"}} -->
+	<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"constrained"}} -->
 	<div class="wp-block-group">
 		<!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"xxx-large"} -->
 		<h2 class="wp-block-heading has-text-align-center has-xxx-large-font-size"><?php echo esc_html__( 'Two tiers.', 'suede' ); ?><br><?php echo esc_html__( 'Zero compromises.', 'suede' ); ?></h2>
@@ -27,7 +27,7 @@
 		<div class="wp-block-column">
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","right":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60"}},"border":{"width":"1px"}},"borderColor":"black","layout":{"type":"constrained"}} -->
 			<div class="wp-block-group has-border-color has-black-border-color" style="border-width:1px;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
-				<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"constrained"}} -->
+				<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"constrained"}} -->
 				<div class="wp-block-group">
 					<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 					<p class="is-style-eyebrow"><?php echo esc_html__( 'Basic', 'suede' ); ?></p>
@@ -47,34 +47,34 @@
 				<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
 				<p class="has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.5"><?php echo esc_html__( 'An annual investment in a theme which builds authority and presence.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"default"}} -->
+				<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
-					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"10px"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|black-10","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-width:1px;padding-bottom:10px;line-height:1">
+					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|black-10","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--10);line-height:1">
 						<!-- wp:icon {"icon":"core/check","align":"center","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"0","bottomRight":"0"}},"dimensions":{"width":"30px"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent","ariaLabel":"Check icon"} /-->
 						<!-- wp:paragraph -->
 						<p><?php echo esc_html__( 'Suede theme', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
-					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"10px"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|black-10","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-width:1px;padding-bottom:10px;line-height:1">
+					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|black-10","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--10);line-height:1">
 						<!-- wp:icon {"icon":"core/check","align":"center","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"0","bottomRight":"0"}},"dimensions":{"width":"30px"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent","ariaLabel":"Check icon"} /-->
 						<!-- wp:paragraph -->
 						<p><?php echo esc_html__( 'Annual updates', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
-					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"10px"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|black-10","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-width:1px;padding-bottom:10px;line-height:1">
+					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|black-10","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--10);line-height:1">
 						<!-- wp:icon {"icon":"core/check","align":"center","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"0","bottomRight":"0"}},"dimensions":{"width":"30px"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent","ariaLabel":"Check icon"} /-->
 						<!-- wp:paragraph -->
 						<p><?php echo esc_html__( 'Basic support', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
-					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"10px"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|black-10","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-width:1px;padding-bottom:10px;line-height:1">
+					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|black-10","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--10);line-height:1">
 						<!-- wp:icon {"icon":"core/check","align":"center","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"0","bottomRight":"0"}},"dimensions":{"width":"30px"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent","ariaLabel":"Check icon"} /-->
 						<!-- wp:paragraph -->
 						<p><?php echo esc_html__( 'Unlimited sites', 'suede' ); ?></p>
@@ -98,7 +98,7 @@
 		<div class="wp-block-column">
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","right":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60"}},"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"border":{"width":"1px"}},"backgroundColor":"black","textColor":"white","borderColor":"black","layout":{"type":"constrained"}} -->
 			<div class="wp-block-group has-border-color has-black-border-color has-white-color has-black-background-color has-text-color has-background has-link-color" style="border-width:1px;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
-				<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"constrained"}} -->
+				<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"constrained"}} -->
 				<div class="wp-block-group">
 					<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 					<p class="is-style-eyebrow"><?php echo esc_html__( 'Lifetime', 'suede' ); ?></p>
@@ -118,34 +118,34 @@
 				<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.5"},"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"x-small"} -->
 				<p class="has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--20);line-height:1.5"><?php echo esc_html__( 'A one-time investment in a theme which builds authority and presence.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"default"}} -->
+				<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
-					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"10px"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|white-15","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--white-15);border-bottom-width:1px;padding-bottom:10px;line-height:1">
+					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|white-15","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--white-15);border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--10);line-height:1">
 						<!-- wp:icon {"icon":"core/check","align":"center","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"0","bottomRight":"0"}},"dimensions":{"width":"30px"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent","ariaLabel":"Check icon"} /-->
 						<!-- wp:paragraph -->
 						<p><?php echo esc_html__( 'Suede theme', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
-					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"10px"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|white-15","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--white-15);border-bottom-width:1px;padding-bottom:10px;line-height:1">
+					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|white-15","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--white-15);border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--10);line-height:1">
 						<!-- wp:icon {"icon":"core/check","align":"center","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"0","bottomRight":"0"}},"dimensions":{"width":"30px"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent","ariaLabel":"Check icon"} /-->
 						<!-- wp:paragraph -->
 						<p><?php echo esc_html__( 'Lifetime updates', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
-					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"10px"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|white-15","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--white-15);border-bottom-width:1px;padding-bottom:10px;line-height:1">
+					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|white-15","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--white-15);border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--10);line-height:1">
 						<!-- wp:icon {"icon":"core/check","align":"center","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"0","bottomRight":"0"}},"dimensions":{"width":"30px"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent","ariaLabel":"Check icon"} /-->
 						<!-- wp:paragraph -->
 						<p><?php echo esc_html__( 'Premium support', 'suede' ); ?></p>
 						<!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
-					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"10px"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|white-15","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--white-15);border-bottom-width:1px;padding-bottom:10px;line-height:1">
+					<!-- wp:group {"style":{"spacing":{"blockGap":"5px","padding":{"bottom":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1"},"border":{"bottom":{"color":"var:preset|color|white-15","width":"1px"},"top":{},"right":{},"left":{}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--white-15);border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--10);line-height:1">
 						<!-- wp:icon {"icon":"core/check","align":"center","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"0","bottomRight":"0"}},"dimensions":{"width":"30px"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent","ariaLabel":"Check icon"} /-->
 						<!-- wp:paragraph -->
 						<p><?php echo esc_html__( 'Unlimited sites', 'suede' ); ?></p>

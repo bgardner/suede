@@ -12,7 +12,7 @@
 		<!-- wp:post-template -->
 			<!-- wp:group {"tagName":"article","layout":{"type":"default"}} -->
 			<article class="wp-block-group">
-				<!-- wp:group {"tagName":"header","style":{"spacing":{"blockGap":"10px"}},"className":"entry-header","layout":{"type":"constrained"}} -->
+				<!-- wp:group {"tagName":"header","style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"className":"entry-header","layout":{"type":"constrained"}} -->
 				<header class="wp-block-group entry-header">
 					<!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
 					<!-- wp:pattern {"slug":"suede/post-meta"} /-->

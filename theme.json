@@ -100,6 +100,7 @@
 		"spacing": {
 			"defaultSpacingSizes": false,
 			"spacingSizes": [
+				{ "name": "10", "size": "10px", "slug": "10" },
 				{ "name": "20", "size": "20px", "slug": "20" },
 				{ "name": "30", "size": "clamp(20px, 3vw, 30px)", "slug": "30" },
 				{ "name": "40", "size": "clamp(30px, 4vw, 40px)", "slug": "40" },
@@ -347,7 +348,7 @@
 					"cite": {
 						"spacing": {
 							"margin": {
-								"top": "10px"
+								"top": "var(--wp--preset--spacing--10)"
 							}
 						},
 						"typography": {
@@ -478,7 +479,7 @@
 			"caption": {
 				"spacing": {
 					"margin": {
-						"top": "10px",
+						"top": "var(--wp--preset--spacing--10)",
 						"bottom": "0"
 					}
 				},

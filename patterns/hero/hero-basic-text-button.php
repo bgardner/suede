@@ -23,8 +23,8 @@
 	<!-- wp:heading {"level":1,"className":"is-style-balanced","style":{"typography":{"textAlign":"center","fontSize":"72px"},"spacing":{"margin":{"top":"var:preset|spacing|20"}}}} -->
 	<h1 class="wp-block-heading has-text-align-center is-style-balanced" style="margin-top:var(--wp--preset--spacing--20);font-size:72px"><?php echo esc_html__( 'Design and launch your WordPress website in minutes.', 'suede' ); ?></h1>
 	<!-- /wp:heading -->
-	<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"},"spacing":{"margin":{"top":"10px"}}},"textColor":"white-50"} -->
-	<p class="has-text-align-center has-white-50-color has-text-color" style="margin-top:10px"><?php echo esc_html__( 'Everything you need to build authority and presence.', 'suede' ); ?></p>
+	<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"},"spacing":{"margin":{"top":"var(--wp--preset--spacing--10)"}}},"textColor":"white-50"} -->
+	<p class="has-text-align-center has-white-50-color has-text-color" style="margin-top:var(--wp--preset--spacing--10)"><?php echo esc_html__( 'Everything you need to build authority and presence.', 'suede' ); ?></p>
 	<!-- /wp:paragraph -->
 	<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 	<div class="wp-block-buttons">

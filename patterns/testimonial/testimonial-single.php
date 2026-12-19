@@ -10,10 +10,10 @@
 	<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
 	<p class="has-text-align-center">★ ★ ★ ★ ★</p>
 	<!-- /wp:paragraph -->
-	<!-- wp:paragraph {"align":"center","className":"is-style-balanced","style":{"spacing":{"margin":{"top":"10px"}},"typography":{"lineHeight":"1.5"}},"fontSize":"small"} -->
-	<p class="has-text-align-center is-style-balanced has-small-font-size" style="margin-top:10px;line-height:1.5"><?php echo esc_html__( '“Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.”', 'suede' ); ?></p>
+	<!-- wp:paragraph {"align":"center","className":"is-style-balanced","style":{"spacing":{"margin":{"top":"var(--wp--preset--spacing--10)"}},"typography":{"lineHeight":"1.5"}},"fontSize":"small"} -->
+	<p class="has-text-align-center is-style-balanced has-small-font-size" style="margin-top:var(--wp--preset--spacing--10);line-height:1.5"><?php echo esc_html__( '“Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.”', 'suede' ); ?></p>
 	<!-- /wp:paragraph -->
-	<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
+	<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
 	<div class="wp-block-group">
 		<!-- wp:image {"width":"40px","height":"40px","scale":"cover","sizeSlug":"full","linkDestination":"none","align":"center","className":"is-style-rounded"} -->
 		<figure class="wp-block-image aligncenter size-full is-resized is-style-rounded"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-avatar-white.svg'; ?>" alt="Sample avatar" style="object-fit:cover;width:40px;height:40px"/></figure>
