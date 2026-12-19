@@ -46,7 +46,7 @@
 				<!-- wp:heading {"className":"is-style-balanced","fontSize":"xx-large"} -->
 				<h2 class="wp-block-heading is-style-balanced has-xx-large-font-size"><?php echo esc_html__( 'Place Authority:', 'suede' ); ?><br><?php echo esc_html__( 'A smarter approach to', 'suede' ); ?><br><?php echo esc_html__( 'real estate discovery', 'suede' ); ?></h2>
 				<!-- /wp:heading -->
-				<!-- wp:paragraph {"className":"is-style-balanced","style":{"elements":{"link":{"color":{"text":"var:preset|color|black-60"}}},"typography":{"lineHeight":"1.5"},"spacing":{"margin":{"top":"var(--wp--preset--spacing--10)"}}},"textColor":"black-60","fontSize":"x-small"} -->
+				<!-- wp:paragraph {"className":"is-style-balanced","style":{"elements":{"link":{"color":{"text":"var:preset|color|black-60"}}},"typography":{"lineHeight":"1.5"},"spacing":{"margin":{"top":"var:preset|spacing|10"}}},"textColor":"black-60","fontSize":"x-small"} -->
 				<p class="is-style-balanced has-black-60-color has-text-color has-link-color has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--10);line-height:1.5"><?php echo esc_html__( 'A framework for becoming the leading expert on the places you serve. At its core is a simple progression: Discovery → Trust → Influence.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:buttons -->

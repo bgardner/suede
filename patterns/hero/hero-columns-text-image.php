@@ -11,7 +11,7 @@
 	<div class="wp-block-columns alignwide are-vertically-aligned-center is-style-column-reverse">
 		<!-- wp:column {"verticalAlignment":"center"} -->
 		<div class="wp-block-column is-vertically-aligned-center">
-			<!-- wp:group {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 			<div class="wp-block-group">
 				<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 				<p class="is-style-eyebrow"><?php echo esc_html__( 'Meet Suede', 'suede' ); ?></p>

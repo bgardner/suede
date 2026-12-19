@@ -20,7 +20,7 @@
 		<!-- wp:heading {"level":3} -->
 		<h3 class="wp-block-heading"><?php echo esc_html__( 'Still have questions?', 'suede' ); ?></h3>
 		<!-- /wp:heading -->
-		<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var(--wp--preset--spacing--10)"}}}} -->
+		<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|10"}}}} -->
 		<p style="margin-top:var(--wp--preset--spacing--10)"><?php echo esc_html__( 'Visit our documentation or contact our support team.', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 		<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}}}} -->
@@ -36,7 +36,7 @@
 	<div class="wp-block-column">
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}}},"backgroundColor":"black-10","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-black-10-background-color has-background" style="padding-top:var(--wp--preset--spacing--20);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--20);padding-left:var(--wp--preset--spacing--30)">
-			<!-- wp:details {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
+			<!-- wp:details {"style":{"spacing":{"blockGap":"var:preset|spacing|10"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
 			<details class="wp-block-details" style="font-style:normal;font-weight:500">
 				<summary><?php echo esc_html__( 'What’s included with my purchase?', 'suede' ); ?></summary>
 				<!-- wp:paragraph {"placeholder":"Type / to add a hidden block","style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} -->
@@ -48,7 +48,7 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}}},"backgroundColor":"black-10","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-black-10-background-color has-background" style="padding-top:var(--wp--preset--spacing--20);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--20);padding-left:var(--wp--preset--spacing--30)">
-			<!-- wp:details {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
+			<!-- wp:details {"style":{"spacing":{"blockGap":"var:preset|spacing|10"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
 			<details class="wp-block-details" style="font-style:normal;font-weight:500">
 				<summary><?php echo esc_html__( 'What’s included with my purchase?', 'suede' ); ?></summary>
 				<!-- wp:paragraph {"placeholder":"Type / to add a hidden block","style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} -->
@@ -60,7 +60,7 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}}},"backgroundColor":"black-10","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-black-10-background-color has-background" style="padding-top:var(--wp--preset--spacing--20);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--20);padding-left:var(--wp--preset--spacing--30)">
-			<!-- wp:details {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
+			<!-- wp:details {"style":{"spacing":{"blockGap":"var:preset|spacing|10"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
 			<details class="wp-block-details" style="font-style:normal;font-weight:500">
 				<summary><?php echo esc_html__( 'What’s included with my purchase?', 'suede' ); ?></summary>
 				<!-- wp:paragraph {"placeholder":"Type / to add a hidden block","style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} -->
@@ -72,7 +72,7 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}}},"backgroundColor":"black-10","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-black-10-background-color has-background" style="padding-top:var(--wp--preset--spacing--20);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--20);padding-left:var(--wp--preset--spacing--30)">
-			<!-- wp:details {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
+			<!-- wp:details {"style":{"spacing":{"blockGap":"var:preset|spacing|10"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
 			<details class="wp-block-details" style="font-style:normal;font-weight:500">
 				<summary><?php echo esc_html__( 'What’s included with my purchase?', 'suede' ); ?></summary>
 				<!-- wp:paragraph {"placeholder":"Type / to add a hidden block","style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} -->
@@ -84,7 +84,7 @@
 		<!-- /wp:group -->
 		<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}}},"backgroundColor":"black-10","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group has-black-10-background-color has-background" style="padding-top:var(--wp--preset--spacing--20);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--20);padding-left:var(--wp--preset--spacing--30)">
-			<!-- wp:details {"style":{"spacing":{"blockGap":"var(--wp--preset--spacing--10)"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
+			<!-- wp:details {"style":{"spacing":{"blockGap":"var:preset|spacing|10"},"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
 			<details class="wp-block-details" style="font-style:normal;font-weight:500">
 				<summary><?php echo esc_html__( 'What’s included with my purchase?', 'suede' ); ?></summary>
 				<!-- wp:paragraph {"placeholder":"Type / to add a hidden block","style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} -->

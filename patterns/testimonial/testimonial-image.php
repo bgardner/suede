@@ -27,7 +27,7 @@
 				<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.2","fontStyle":"normal","fontWeight":"400"},"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"xx-large"} -->
 				<p class="has-xx-large-font-size" style="margin-top:var(--wp--preset--spacing--20);font-style:normal;font-weight:400;line-height:1.2"><em><?php echo esc_html__( 'Rooted in simplicity, Suede delivers an unmistakable sense of refinement, authority, and presence.', 'suede' ); ?></em></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:group {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20","left":"var(--wp--preset--spacing--10)"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+				<!-- wp:group {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20","left":"var:preset|spacing|10"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 				<div class="wp-block-group">
 					<!-- wp:separator {"className":"is-style-short","backgroundColor":"accent"} -->
 					<hr class="wp-block-separator has-text-color has-accent-color has-alpha-channel-opacity has-accent-background-color has-background is-style-short"/>
