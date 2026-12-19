@@ -3,13 +3,13 @@ Contributors: bgardner
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5
+Stable tag: 0.6
 License: GNU General Public License v3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 == Description ==
 
-A refined approach to design centered on authority and presence.
+A refined WordPress block theme for creative design and AI-assisted development.
 
 == Copyright ==
 
