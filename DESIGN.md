@@ -95,7 +95,7 @@ Treat **1280px** as the primary composition width for page sections, not a requi
 
 Maintain consistent horizontal page gutters using the project’s existing values. When no values exist, choose gutters from the spacing scale and reduce them deliberately as the viewport narrows. Containers must retain usable edge space before reaching their maximum width.
 
-Use the spacing scale **20, 30, 40, 60, 80, and 100px** for composition. Use smaller values to connect related elements and larger values to separate sections, ideas, or changes in visual mode. Major sections should usually receive more space than their internal relationships.
+Use the spacing scale **10, 20, 30, 40, 60, 80, and 100px** for composition. Use smaller values to connect related elements and larger values to separate sections, ideas, or changes in visual mode. Major sections should usually receive more space than their internal relationships.
 
 Compact interface gaps, icon-to-label spacing, and control padding may require values below 20px. Reuse the project’s existing compact spacing values; where none exist, establish a small consistent set rather than choosing a new value for each element.
 
