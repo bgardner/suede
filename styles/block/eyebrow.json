@@ -12,7 +12,7 @@
 			"fontSize": "var(--wp--preset--font-size--xx-small)",
 			"fontWeight": "500",
 			"letterSpacing": "0.05em",
-			"lineHeight": "var(--wp--custom--line-height--medium)",
+			"lineHeight": "1.5",
 			"textTransform": "uppercase"
 		}
 	}
