@@ -91,36 +91,35 @@ button,
 
 /* Scroll reveal */
 
-@media (min-width: 600px) {
-
-	.site-header:has(.scroll-reveal) {
-		position: sticky;
-		top: 0;
-		z-index: 1000;
-	}
-
-}
-
 @media (min-width: 600px) and (prefers-reduced-motion: no-preference) {
 
-	html:has(.site-header .scroll-reveal) {
-		container-name: suede-scroll;
-		container-type: scroll-state;
-	}
+	@supports (container-type: scroll-state) {
 
-	.site-header:has(.scroll-reveal) {
-		transition: transform var(--suede-motion-fast) var(--suede-motion-ease);
-	}
-
-	@container suede-scroll scroll-state(scrolled: bottom) and scroll-state(scrollable: top) {
-		.site-header:has(.scroll-reveal) {
-			transform: translateY(-100%);
+		html:has(.site-header) {
+			container-name: suede-scroll;
+			container-type: scroll-state;
 		}
-	}
 
-	.site-header:has(.scroll-reveal):focus-within {
-		transform: none;
-		transition: none;
+		@container suede-scroll scroll-state(scrolled: none) or scroll-state(scrolled: x) or scroll-state(scrolled: y) {
+			.site-header:not(:has(.no-scroll-reveal)) {
+				position: sticky;
+				top: 0;
+				z-index: 1000;
+				transition: transform var(--suede-motion-fast) var(--suede-motion-ease);
+			}
+
+			.site-header:not(:has(.no-scroll-reveal)):focus-within {
+				transform: none;
+				transition: none;
+			}
+		}
+
+		@container suede-scroll scroll-state(scrolled: bottom) and scroll-state(scrollable: top) {
+			.site-header:not(:has(.no-scroll-reveal)) {
+				transform: translateY(-100%);
+			}
+		}
+
 	}
 
 }
