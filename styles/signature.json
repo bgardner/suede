@@ -1,0 +1,10 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"title": "Signature",
+	"description": "Suede’s original design aesthetic.",
+	"settings": {
+	},
+	"styles": {
+	}
+}
