@@ -78,7 +78,7 @@ Apply `-webkit-font-smoothing: antialiased` and `-moz-osx-font-smoothing: graysc
 
 Build primarily with black (`#000000`) and white (`#ffffff`). Use accent gold (`#aa6600`) for emphasis, interaction, rules, borders, and small moments of identity rather than as a dominant field color.
 
-Use Surface (`#f5f5f5`), Subtle (`#999999`), and Muted (`#666666`) to establish hierarchy, distinguish content areas, and introduce tonal variation. Prefer the core palette over unrelated grays or secondary colors.
+Use Surface (`#eeeeee`), Subtle (`#999999`), and Muted (`#666666`) to establish hierarchy, distinguish content areas, and introduce tonal variation. Prefer the core palette over unrelated grays or secondary colors.
 
 Introduce transparency selectively when the composition benefits from it. Always evaluate color contrast against the actual background to preserve readability.
 
