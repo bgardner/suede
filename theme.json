@@ -80,10 +80,10 @@
 		"shadow": {
 			"defaultPresets": false,
 			"presets": [
-				{ "name": "Soft", "shadow": "0 0 5px var(--wp--preset--color--black-10)", "slug": "soft" },
-				{ "name": "Strong", "shadow": "0 20px 40px var(--wp--preset--color--black-10)", "slug": "strong" },
+				{ "name": "Soft", "shadow": "0 0 5px rgb(from var(--wp--preset--color--black) r g b / 0.1)", "slug": "soft" },
+				{ "name": "Strong", "shadow": "0 20px 40px rgb(from var(--wp--preset--color--black) r g b / 0.1)", "slug": "strong" },
 				{ "name": "Solid", "shadow": "8px 8px 0 var(--wp--preset--color--accent)", "slug": "solid" },
-				{ "name": "Subtle", "shadow": "12px 12px 0 var(--wp--preset--color--accent-15)", "slug": "subtle" }
+				{ "name": "Subtle", "shadow": "12px 12px 0 rgb(from var(--wp--preset--color--accent) r g b / 0.15)", "slug": "subtle" }
 			]
 		},
 		"spacing": {
