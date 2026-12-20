@@ -1,6 +1,6 @@
 # Suede
 
-Suede is a refined design system centered on authority and presence, expressed through WordPress and other digital media. Its visual language favors strong typography, generous space, deliberate contrast, purposeful imagery, and confident composition.
+Suede is a refined WordPress block theme for creative design and AI-assisted development. Its default visual language favors strong typography, generous space, deliberate contrast, purposeful imagery, and confident composition.
 
 Suede isn’t designed around a collection of styles. It’s designed around a system of decisions.
 
@@ -76,7 +76,7 @@ Apply `-webkit-font-smoothing: antialiased` and `-moz-osx-font-smoothing: graysc
 
 ### Color
 
-Build primarily with Contrast (`contrast`, black, `#000000`) and Base (`base`, white, `#ffffff`). Use accent gold (`#aa6600`) for emphasis, interaction, rules, borders, and small moments of identity rather than as a dominant field color.
+Build primarily with Base (`base`, `#ffffff`) and Contrast (`contrast`, `#000000`). Use Accent (`accent`, `#aa6600`) for emphasis, interaction, and moments of identity. Accent may become a dominant field color when the visual thesis supports it.
 
 Use Surface (`#eeeeee`), Subtle (`#999999`), and Muted (`#666666`) to establish hierarchy, distinguish content areas, and introduce tonal variation. Prefer the core palette over unrelated grays or secondary colors.
 
@@ -127,13 +127,13 @@ Favor square, direct geometry for buttons, form controls, separators, and primar
 
 Use borders and rules sparingly, typically at **1px**, to define structure. Avoid outlining every content group.
 
-Treat shadows as accents, not ambient decoration. Suede’s shadow vocabulary includes two neutral shadows (Soft and Strong) and one offset black shadow (Solid ). Use neutral shadows to create separation and depth, and offset accent shadows for graphic emphasis. Use verified project presets and avoid routine card shadows across the interface.
+Treat shadows as accents, not ambient decoration. Suede’s shadow vocabulary includes two tonal shadows (Soft and Strong) and one offset shadow (Solid), all derived from Contrast. Use tonal shadows to create separation and depth, and offset shadows for graphic emphasis. Avoid routine card shadows across the interface.
 
 ### Interaction
 
 Inline text links should remain visibly identifiable, normally through an underline. Navigation may use a consistent treatment appropriate to its context, with clear current and interactive states. Hover may shift toward the accent color where contrast remains readable.
 
-Primary buttons use the accent color with white, uppercase small text, medium weight, and generous padding. Outline buttons use a transparent background with an accent border and text. On hover, filled buttons become transparent with an accent border and text, while outline buttons become accent-filled with white text. Choose square, moderate, or rounded corner geometry according to the composition and apply it consistently within the experience.
+Primary buttons default to an Accent background with Base text, 14px type, 500 weight, and generous padding. Outline buttons use a transparent background with an Accent border. On hover, filled buttons become transparent with Contrast text, while outline buttons become Accent-filled with Base text. Choose square, moderate, or rounded corner geometry according to the composition and apply it consistently within the experience.
 
 Check each button state against its actual background. On dark or image-led surfaces where the default treatment loses clarity, use Contrast or Base from the core palette to preserve contrast while retaining the same typography, padding, hover behavior, and corner geometry. Keep primary and secondary actions distinguishable.
 
@@ -187,4 +187,4 @@ When rendered verification is unavailable, distinguish design intent from verifi
 
 ## Application
 
-Treat these specifications as constraints, not templates. Preserve Suede’s visual character across subjects and media without forcing every composition into the same aesthetic. Interpret the system according to content, context, and medium. Variation should strengthen the composition rather than add novelty.
+Treat these specifications as design guidance, not templates. Preserve Suede’s visual character when working within its established aesthetic, and adapt its defaults when developing an independent visual language. Apply the underlying principles according to content, context, and medium. Variation should strengthen the composition rather than add novelty.
