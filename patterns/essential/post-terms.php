@@ -5,9 +5,15 @@
  * Inserter: no
  */
 ?>
-<!-- wp:group {"tagName":"footer","style":{"spacing":{"blockGap":"0px"}},"className":"entry-footer","layout":{"type":"constrained"}} -->
-<footer class="wp-block-group entry-footer">
-	<!-- wp:post-terms {"term":"category","prefix":"<?php echo esc_html__( 'In:', 'suede' ); ?> "} /-->
-	<!-- wp:post-terms {"term":"post_tag","prefix":"<?php echo esc_html__( 'Tags:', 'suede' ); ?> "} /-->
+<!-- wp:group {"tagName":"footer","className":"entry-footer","style":{"spacing":{"blockGap":"0"}},"fontSize":"x-small","layout":{"type":"constrained"}} -->
+<footer class="wp-block-group entry-footer has-x-small-font-size">
+	<!-- wp:post-terms <?php echo serialize_block_attributes( [
+		'term'   => 'category',
+		'prefix' => __( 'In:', 'suede' ) . ' ',
+	] ); ?> /-->
+	<!-- wp:post-terms <?php echo serialize_block_attributes( [
+		'term'   => 'post_tag',
+		'prefix' => __( 'Tags:', 'suede' ) . ' ',
+	] ); ?> /-->
 </footer>
 <!-- /wp:group -->
