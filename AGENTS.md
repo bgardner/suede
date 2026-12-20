@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Suede is a WordPress block theme designed to support traditional site building and AI-assisted development.
+Suede is a refined WordPress block theme for creative design and AI-assisted development.
 
 ## Foundation
 
@@ -16,23 +16,32 @@ Suede is a WordPress block theme designed to support traditional site building a
 - Use block attributes for individual design decisions.
 - Use block styles for optional visual treatments.
 - Introduce custom CSS, JavaScript, or PHP only when necessary.
-- Never invent preset slugs, block attributes, or registered styles.
-- Preserve existing preset slugs and identifiers when modifying Suede.
+- Never reference undefined preset slugs, unsupported block attributes, or unregistered styles.
+- Preserve existing preset slugs and identifiers when maintaining Suede itself.
 - Ensure serialized block attributes and rendered HTML remain consistent.
 
 ## Theme structure
 
 - `/templates/` contains page and post templates.
 - `/parts/` contains reusable template parts.
-- `/patterns/essential/` contains foundational patterns referenced by templates and template parts.
-- Other pattern directories contain optional creative patterns.
+- Root-level files within `/patterns/` contain essential patterns referenced by templates and template parts.
+- Subdirectories within `/patterns/` contain optional creative patterns.
 - `/styles/block/` contains optional block style variations.
 
 ## Building from Suede
 
-When using Suede as the foundation for a new theme, adapt its design system to the project rather than treating its visual defaults as requirements.
+Suede provides a technical foundation, not a prescribed aesthetic. When forking Suede to create an independent theme, establish a visual language appropriate to the project.
 
-Remove unused patterns, block styles, assets, and utilities where appropriate. Preserve essential functionality and verify dependencies before removing files.
+- Remove optional pattern subdirectories from `/patterns/`.
+- Remove `/styles/block/` and unused style variations.
+- Remove unused assets, utilities, and supporting code.
+- Retain essential patterns, templates, and template parts until their replacements are established.
+- Adapt design tokens, typography, colors, spacing, and layout settings to the project.
+- Update theme metadata, identifiers, text domains, and namespaces to reflect the new theme.
+- Replace `DESIGN.md` with guidance specific to the new visual language.
+- Verify dependencies and remove obsolete references when deleting files.
+
+Retain only what serves the project. Do not preserve Suede’s creative decisions solely because they are included in the original theme.
 
 ## Validation
 
