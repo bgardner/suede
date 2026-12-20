@@ -6,11 +6,11 @@ Suede isn’t designed around a collection of styles. It’s designed around a s
 
 ## Principles
 
-* Prefer fewer, stronger ideas. Decide what deserves attention and give it scale, weight, and room. Remove anything that weakens the message.
-* Hierarchy before decoration. Establish priority through type, spacing, form, and contrast. Let those elements work before adding anything more.
-* Space makes things matter. Give content enough room to breathe. Apply it with true purpose, not just for visual effect or unnecessary decoration.
-* Repetition creates coherence. Use consistent patterns to build familiarity and rhythm. Introduce variation only when the content calls for it.
-* Restraint, not minimalism. Be selective while preserving balance, character, and depth. Compositions should always feel confident and complete.
+- Prefer fewer, stronger ideas. Decide what deserves attention and give it scale, weight, and room. Remove anything that weakens the message.
+- Hierarchy before decoration. Establish priority through type, spacing, form, and contrast. Let those elements work before adding anything more.
+- Space makes things matter. Give content enough room to breathe. Apply it with true purpose, not just for visual effect or unnecessary decoration.
+- Repetition creates coherence. Use consistent patterns to build familiarity and rhythm. Introduce variation only when the content calls for it.
+- Restraint, not minimalism. Be selective while preserving balance, character, and depth. Compositions should always feel confident and complete.
 
 ## How to apply this system
 
@@ -78,7 +78,7 @@ Apply `-webkit-font-smoothing: antialiased` and `-moz-osx-font-smoothing: graysc
 
 Build primarily with Base (`base`, `#ffffff`) and Contrast (`contrast`, `#000000`). Use Accent (`accent`, `#aa6600`) for emphasis, interaction, and moments of identity. Accent may become a dominant field color when the visual thesis supports it.
 
-Use Surface (`#eeeeee`), Subtle (`#999999`), and Muted (`#666666`) to establish hierarchy, distinguish content areas, and introduce tonal variation. Prefer the core palette over unrelated grays or secondary colors.
+Use Surface (`surface`, `#eeeeee`), Subtle (`subtle`, `#999999`), and Muted (`muted`, `#666666`) to establish hierarchy, distinguish content areas, and introduce tonal variation. Prefer the core palette over unrelated grays or secondary colors.
 
 Introduce transparency selectively when the composition benefits from it. Always evaluate color contrast against the actual background to preserve readability.
 
@@ -90,8 +90,8 @@ Use **Fade Down**, **Fade Up**, **Fade Right**, or **Fade Left** when imagery ne
 
 Use two global layout widths according to content. Introduce narrower local constraints when the composition benefits from a more focused measure.
 
-* **640px:** Sustained reading and long-form text.
-* **1280px:** Broad page compositions, navigation, grids, columns, and substantial imagery.
+- **640px:** Sustained reading and long-form text.
+- **1280px:** Broad page compositions, navigation, grids, columns, and substantial imagery.
 
 Treat **1280px** as the primary composition width for page sections, not a requirement that every element fill it. Backgrounds may span the viewport while inner content generally sits within a centered container. Explicitly constrain inner content of full-width blocks, including Cover blocks, to the theme’s wide alignment. Reading copy may retain its 640px measure within a wider composition. Do not constrain multi-column sections to the reading measure.
 
@@ -165,7 +165,7 @@ In WordPress, use Suede’s **Fade In** (`is-style-fade-in`) and **Fade In Up** 
 
 Use **250ms** for quick interface transitions and **500ms** for larger visual movement, with **ease-out** timing. For directional entrance motion, use a travel distance of **30px**. For image zoom on hover, use a scale of **1.05** and contain the enlargement within the intended image area. Reserve zoom for imagery.
 
-Scroll reveal is enabled by default in supporting desktop browsers. Add no-scroll-reveal to the Group inside the header template part to disable it.
+Scroll reveal is enabled by default in supporting desktop browsers. Add `no-scroll-reveal` to the Group inside the header template part to disable it.
 
 Treat motion as progressive enhancement. Content must remain immediately visible when animation is unsupported or reduced motion is requested. Meaning, navigation, and interaction must survive with motion disabled.
 
@@ -173,18 +173,20 @@ Treat motion as progressive enhancement. Content must remain immediately visible
 
 Before delivering a new composition or meaningful revision, check the rendered result against these questions:
 
-* Is the primary visual priority clear, with supporting content visibly subordinate?
-* Do typography, imagery, and space express a coherent thesis rather than a generic template?
-* Do repeated elements behave consistently, with variation justified by content?
-* Do widths, spacing, and grouping communicate useful relationships?
-* Does the composition retain its intent across narrow, intermediate, and wide viewports?
-* Are text, controls, and every interaction state readable and accessible on their actual backgrounds?
-* Does the experience remain usable with keyboard input, enlarged text, and motion disabled?
-* Are referenced presets, assets, and capabilities verified in the implementation?
-* Can anything be removed without weakening meaning, function, or character?
+- Is the primary visual priority clear, with supporting content visibly subordinate?
+- Do typography, imagery, and space express a coherent thesis rather than a generic template?
+- Do repeated elements behave consistently, with variation justified by content?
+- Do widths, spacing, and grouping communicate useful relationships?
+- Does the composition retain its intent across narrow, intermediate, and wide viewports?
+- Are text, controls, and every interaction state readable and accessible on their actual backgrounds?
+- Does the experience remain usable with keyboard input, enlarged text, and motion disabled?
+- Are referenced presets, assets, and capabilities verified in the implementation?
+- Can anything be removed without weakening meaning, function, or character?
 
 When rendered verification is unavailable, distinguish design intent from verified behavior. Do not claim checks that were not performed.
 
 ## Application
 
-Treat these specifications as design guidance, not templates. Preserve Suede’s visual character when working within its established aesthetic, and adapt its defaults when developing an independent visual language. Apply the underlying principles according to content, context, and medium. Variation should strengthen the composition rather than add novelty.
+Treat these specifications as design guidance, not templates. Preserve Suede’s visual character when working within its established aesthetic. Apply the underlying principles according to content, context, and medium. Variation should strengthen the composition rather than add novelty.
+
+When building an independent theme from Suede, establish a visual language appropriate to the project and replace this document accordingly. Refer to `AGENTS.md` for development, implementation, and validation guidance.

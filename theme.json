@@ -141,60 +141,12 @@
 				{ "fluid": false, "name": "xxSmall", "size": "14px", "slug": "xx-small" },
 				{ "fluid": false, "name": "xSmall", "size": "16px", "slug": "x-small" },
 				{ "fluid": false, "name": "Base", "size": "18px", "slug": "base" },
-				{
-					"fluid": {
-						"min": "18px",
-						"max": "20px"
-					},
-					"name": "Small",
-					"size": "20px",
-					"slug": "small"
-				},
-				{
-					"fluid": {
-						"min": "18px",
-						"max": "24px"
-					},
-					"name": "Medium",
-					"size": "24px",
-					"slug": "medium"
-				},
-				{
-					"fluid": {
-						"min": "24px",
-						"max": "30px"
-					},
-					"name": "Large",
-					"size": "30px",
-					"slug": "large"
-				},
-				{
-					"fluid": {
-						"min": "30px",
-						"max": "36px"
-					},
-					"name": "xLarge",
-					"size": "36px",
-					"slug": "x-large"
-				},
-				{
-					"fluid": {
-						"min": "36px",
-						"max": "48px"
-					},
-					"name": "xxLarge",
-					"size": "48px",
-					"slug": "xx-large"
-				},
-				{
-					"fluid": {
-						"min": "48px",
-						"max": "60px"
-					},
-					"name": "xxxLarge",
-					"size": "60px",
-					"slug": "xxx-large"
-				}
+				{ "fluid": { "min": "18px", "max": "20px" }, "name": "Small", "size": "20px", "slug": "small" },
+				{ "fluid": { "min": "18px", "max": "24px" }, "name": "Medium", "size": "24px", "slug": "medium" },
+				{ "fluid": { "min": "24px", "max": "30px" }, "name": "Large", "size": "30px", "slug": "large" },
+				{ "fluid": { "min": "30px", "max": "36px" }, "name": "xLarge", "size": "36px", "slug": "x-large" },
+				{ "fluid": { "min": "36px", "max": "48px" }, "name": "xxLarge", "size": "48px", "slug": "xx-large" },
+				{ "fluid": { "min": "48px", "max": "60px" }, "name": "xxxLarge", "size": "60px", "slug": "xxx-large" }
 			]
 		},
 		"useRootPaddingAwareAlignments": true,
