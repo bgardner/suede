@@ -12,9 +12,9 @@
 				"spacing": {
 					"spacingSizes": [
 						{ "name": "xSmall", "size": "10px", "slug": "x-small" },
-						{ "name": "Small", "size": "12px", "slug": "small" },
+						{ "name": "Small", "size": "15px", "slug": "small" },
 						{ "name": "Medium", "size": "20px", "slug": "medium" },
-						{ "name": "Large", "size": "30px", "slug": "large" },
+						{ "name": "Large", "size": "25px", "slug": "large" },
 						{ "name": "xLarge", "size": "40px", "slug": "x-large" }
 					]
 				}
@@ -212,10 +212,10 @@
 						},
 						"spacing": {
 							"padding": {
-								"top": "12px",
-								"right": "20px",
-								"bottom": "12px",
-								"left": "20px"
+								"top": "15px",
+								"right": "25px",
+								"bottom": "15px",
+								"left": "25px"
 							}
 						},
 						":hover": {
@@ -408,10 +408,10 @@
 				"css": "{ width: auto; }",
 				"spacing": {
 					"padding": {
-						"top": "12px",
-						"right": "20px",
-						"bottom": "12px",
-						"left": "20px"
+						"top": "15px",
+						"right": "25px",
+						"bottom": "15px",
+						"left": "25px"
 					}
 				},
 				"typography": {
