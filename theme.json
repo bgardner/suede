@@ -11,7 +11,7 @@
 			"core/button": {
 				"spacing": {
 					"spacingSizes": [
-						{ "name": "xSmall", "size": "10px", "slug": "x-small" },
+						{ "name": "xSmall", "size": "12px", "slug": "x-small" },
 						{ "name": "Small", "size": "15px", "slug": "small" },
 						{ "name": "Medium", "size": "20px", "slug": "medium" },
 						{ "name": "Large", "size": "25px", "slug": "large" },
@@ -229,7 +229,7 @@
 			},
 			"core/buttons": {
 				"spacing": {
-					"blockGap": "var(--wp--preset--spacing--20)"
+					"blockGap": "var(--wp--preset--spacing--10)"
 				}
 			},
 			"core/code": {
