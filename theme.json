@@ -259,6 +259,9 @@
 				"css": "& .wp-block-navigation-item:hover { color: var(--wp--preset--color--accent); }",
 				"spacing": {
 					"blockGap": "var(--wp--preset--spacing--20)"
+				},
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xx-small)"
 				}
 			},
 			"core/post-comments-form": {
@@ -413,11 +416,9 @@
 					}
 				},
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--xxx-small)",
+					"fontSize": "var(--wp--preset--font-size--xx-small)",
 					"fontWeight": "500",
-					"letterSpacing": "0.05em",
-					"lineHeight": "1.5",
-					"textTransform": "uppercase"
+					"lineHeight": "1.5"
 				},
 				":hover": {
 					"color": {
