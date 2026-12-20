@@ -10,7 +10,7 @@
 	<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"default"}} -->
 	<div class="wp-block-group">
 		<!-- wp:site-title {"level":0,"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","textAlign":"center"}},"fontSize":"large"} /-->
-		<!-- wp:site-tagline {"style":{"typography":{"textAlign":"center","textTransform":"uppercase","letterSpacing":"0.05em","fontWeight":"500"}},"textColor":"white-50","fontSize":"xxx-small"} /-->
+		<!-- wp:site-tagline {"style":{"typography":{"textAlign":"center","textTransform":"uppercase","letterSpacing":"0.05em","fontWeight":"500"}},"textColor":"subtle","fontSize":"xxx-small"} /-->
 	</div>
 	<!-- /wp:group -->
 	<!-- wp:navigation {"showSubmenuIcon":false,"submenuVisibility":"always","overlayMenu":"never","style":{"spacing":{"blockGap":"var:preset|spacing|20"},"typography":{"textTransform":"uppercase","letterSpacing":"0.05em","fontWeight":"500"}},"fontSize":"xx-small","layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} /-->
