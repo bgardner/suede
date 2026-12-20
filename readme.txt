@@ -51,5 +51,4 @@ License URL: https://www.gnu.org/licenses/gpl-3.0.html
 sample-avatar.svg
 sample-avatar-white.svg
 sample-image.svg
-sample-image-white.svg
 suede-mark.svg
