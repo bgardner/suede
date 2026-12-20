@@ -10,8 +10,8 @@
 	<!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"xx-large"} -->
 	<h2 class="wp-block-heading has-text-align-center has-xx-large-font-size"><?php echo esc_html__( 'Meet Suede', 'suede' ); ?></h2>
 	<!-- /wp:heading -->
-	<!-- wp:paragraph {"className":"is-style-balanced","style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|white-50"}}}},"textColor":"white-50"} -->
-	<p class="has-text-align-center is-style-balanced has-white-50-color has-text-color has-link-color" style="margin-top:var(--wp--preset--spacing--20)"><?php echo esc_html__( 'Rooted in simplicity and designed with precision, Suede delivers an unmistakable sense of style, authority, and presence.', 'suede' ); ?></p>
+	<!-- wp:paragraph {"className":"is-style-balanced","style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|subtle"}}}},"textColor":"subtle"} -->
+	<p class="has-text-align-center is-style-balanced has-subtle-color has-text-color has-link-color" style="margin-top:var(--wp--preset--spacing--20)"><?php echo esc_html__( 'Rooted in simplicity and designed with precision, Suede delivers an unmistakable sense of style, authority, and presence.', 'suede' ); ?></p>
 	<!-- /wp:paragraph -->
 	<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center","orientation":"horizontal"}} -->
 	<div class="wp-block-buttons">

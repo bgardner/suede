@@ -47,22 +47,22 @@
 			],
 			"gradients": [
 				{
-					"gradient": "linear-gradient(to bottom, var(--wp--preset--color--black) 0%, var(--wp--preset--color--black-50) 100%)",
+					"gradient": "linear-gradient(to bottom, var(--wp--preset--color--black) 0%, rgb(from var(--wp--preset--color--black) r g b / 0.5) 100%)",
 					"name": "Fade Down",
 					"slug": "fade-down"
 				},
 				{
-					"gradient": "linear-gradient(to top, var(--wp--preset--color--black) 0%, var(--wp--preset--color--black-50) 100%)",
+					"gradient": "linear-gradient(to top, var(--wp--preset--color--black) 0%, rgb(from var(--wp--preset--color--black) r g b / 0.5) 100%)",
 					"name": "Fade Up",
 					"slug": "fade-up"
 				},
 				{
-					"gradient": "linear-gradient(to right, var(--wp--preset--color--black) 0%, var(--wp--preset--color--black) 25%, var(--wp--preset--color--black-50) 100%)",
+					"gradient": "linear-gradient(to right, var(--wp--preset--color--black) 0%, var(--wp--preset--color--black) 25%, rgb(from var(--wp--preset--color--black) r g b / 0.5) 100%)",
 					"name": "Fade Right",
 					"slug": "fade-right"
 				},
 				{
-					"gradient": "linear-gradient(to left, var(--wp--preset--color--black) 0%, var(--wp--preset--color--black) 25%, var(--wp--preset--color--black-50) 100%)",
+					"gradient": "linear-gradient(to left, var(--wp--preset--color--black) 0%, var(--wp--preset--color--black) 25%, rgb(from var(--wp--preset--color--black) r g b / 0.5) 100%)",
 					"name": "Fade Left",
 					"slug": "fade-left"
 				}
@@ -82,8 +82,7 @@
 			"presets": [
 				{ "name": "Soft", "shadow": "0 0 5px rgb(from var(--wp--preset--color--black) r g b / 0.1)", "slug": "soft" },
 				{ "name": "Strong", "shadow": "0 20px 40px rgb(from var(--wp--preset--color--black) r g b / 0.1)", "slug": "strong" },
-				{ "name": "Solid", "shadow": "8px 8px 0 var(--wp--preset--color--accent)", "slug": "solid" },
-				{ "name": "Subtle", "shadow": "12px 12px 0 rgb(from var(--wp--preset--color--accent) r g b / 0.15)", "slug": "subtle" }
+				{ "name": "Solid", "shadow": "10px 10px 0 var(--wp--preset--color--black)", "slug": "solid" }
 			]
 		},
 		"spacing": {

@@ -25,8 +25,8 @@
 		<!-- /wp:column -->
 	</div>
 	<!-- /wp:columns -->
-	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|black-10","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
-	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
+	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|surface","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
+	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--surface);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
@@ -43,8 +43,8 @@
 		<!-- /wp:column -->
 	</div>
 	<!-- /wp:columns -->
-	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|black-10","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
-	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
+	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|surface","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
+	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--surface);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
@@ -61,8 +61,8 @@
 		<!-- /wp:column -->
 	</div>
 	<!-- /wp:columns -->
-	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|black-10","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
-	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
+	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|surface","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
+	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--surface);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
@@ -79,8 +79,8 @@
 		<!-- /wp:column -->
 	</div>
 	<!-- /wp:columns -->
-	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|black-10","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
-	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
+	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|surface","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
+	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--surface);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
@@ -97,8 +97,8 @@
 		<!-- /wp:column -->
 	</div>
 	<!-- /wp:columns -->
-	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|black-10","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
-	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--black-10);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
+	<!-- wp:columns {"style":{"border":{"bottom":{"color":"var:preset|color|surface","style":"solid","width":"1px"},"top":{},"right":{},"left":{}},"spacing":{"padding":{"top":"15px","bottom":"15px"},"blockGap":{"top":"5px","left":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.5"}},"fontSize":"x-small"} -->
+	<div class="wp-block-columns has-x-small-font-size" style="border-bottom-color:var(--wp--preset--color--surface);border-bottom-style:solid;border-bottom-width:1px;padding-top:15px;padding-bottom:15px;line-height:1.5">
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->

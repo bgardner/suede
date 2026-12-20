@@ -32,8 +32,8 @@
 					<!-- wp:separator {"className":"is-style-short","backgroundColor":"accent"} -->
 					<hr class="wp-block-separator has-text-color has-accent-color has-alpha-channel-opacity has-accent-background-color has-background is-style-short"/>
 					<!-- /wp:separator -->
-					<!-- wp:paragraph {"className":"is-style-eyebrow","style":{"elements":{"link":{"color":{"text":"var:preset|color|black-60"}}}},"textColor":"black-60","fontSize":"xxx-small"} -->
-					<p class="is-style-eyebrow has-black-60-color has-text-color has-link-color has-xxx-small-font-size"><?php echo esc_html__( 'Jennifer Kayne · Designer', 'suede' ); ?></p>
+					<!-- wp:paragraph {"className":"is-style-eyebrow","style":{"elements":{"link":{"color":{"text":"var:preset|color|muted"}}}},"textColor":"muted","fontSize":"xxx-small"} -->
+					<p class="is-style-eyebrow has-muted-color has-text-color has-link-color has-xxx-small-font-size"><?php echo esc_html__( 'Jennifer Kayne · Designer', 'suede' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
