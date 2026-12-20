@@ -30,12 +30,15 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 When creating an HTML mockup intended for WordPress implementation:
 
 - Use the design tokens defined in `theme.json`.
-- Use WordPress preset custom properties in the mockup, defining them when working outside WordPress.
-- Reproduce generated fluid typography, spacing, root padding, block gaps, layout widths, and font settings. Account for existing Global Styles when applicable.
-- Introduce new tokens when required by the creative direction.
+- Define and reference WordPress preset custom properties for colors, font families, font sizes, and spacing when working outside WordPress.
+- Reproduce fluid typography using `clamp()` with the configured minimum and maximum sizes and viewport widths. Do not substitute maximum values for fluid behavior.
+- Match layout widths, root padding, block gaps, spacing, and font settings. Account for existing Global Styles when applicable.
+- Introduce new tokens when required by the creative direction. Register reusable values in `theme.json` before referencing them in templates or patterns.
 - Map compositions to native WordPress blocks and editable content before implementation. Identify unsupported interactions or required custom behavior before design approval.
+- Prefer native responsive behavior. Introduce custom breakpoints only when necessary.
 - Preserve typography, proportions, spacing, hierarchy, and responsive behavior during implementation.
 - Keep page-specific content editable through the block editor.
+- Compare the mockup and WordPress implementation at equivalent viewport widths, including 390px, 768px, and 1440px. Review navigation, column stacking, image cropping, text wrapping, and horizontal overflow.
 - Do not compromise an approved design solely to accommodate Suede’s defaults.
 
 ## Page implementation
