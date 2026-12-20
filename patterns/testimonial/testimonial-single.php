@@ -16,7 +16,7 @@
 	<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
 	<div class="wp-block-group">
 		<!-- wp:image {"width":"40px","height":"40px","scale":"cover","sizeSlug":"full","linkDestination":"none","align":"center","className":"is-style-rounded"} -->
-		<figure class="wp-block-image aligncenter size-full is-resized is-style-rounded"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-avatar-white.svg'; ?>" alt="Sample avatar" style="object-fit:cover;width:40px;height:40px"/></figure>
+		<figure class="wp-block-image aligncenter size-full is-resized is-style-rounded"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-avatar-white.svg'; ?>" alt="<?php echo esc_attr__( 'Sample avatar', 'suede' ); ?>" style="object-fit:cover;width:40px;height:40px"/></figure>
 		<!-- /wp:image -->
 		<!-- wp:paragraph -->
 		<p><?php echo esc_html__( 'Jennifer Kayne, Designer', 'suede' ); ?></p>

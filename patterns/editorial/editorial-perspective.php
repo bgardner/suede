@@ -13,7 +13,7 @@
 		<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:120px">
 			<!-- wp:group {"style":{"dimensions":{"minHeight":"120px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
 			<div class="wp-block-group" style="min-height:120px">
-				<!-- wp:icon {"icon":"core/chart-bar","style":{"dimensions":{"width":"48px"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"textColor":"base","ariaLabel":"Chart bar icon"} /-->
+				<!-- wp:icon {"icon":"core/chart-bar","style":{"dimensions":{"width":"48px"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"textColor":"base","ariaLabel":<?php echo wp_json_encode( __( 'Chart bar icon', 'suede' ), JSON_HEX_TAG ); ?>} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>

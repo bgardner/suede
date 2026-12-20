@@ -14,7 +14,7 @@
 			<!-- wp:group {"style":{"spacing":{"padding":{"right":"var:preset|spacing|80"},"blockGap":"var:preset|spacing|20"},"@tablet":{"spacing":{"padding":{"right":"0"}}},"@mobile":{"spacing":{"padding":{"right":"0"}}}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group" style="padding-right:var(--wp--preset--spacing--80)">
 				<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"4/3","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
-				<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-image.svg'; ?>" alt="Sample image" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+				<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-image.svg'; ?>" alt="<?php echo esc_attr__( 'Sample image', 'suede' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 				<!-- /wp:image -->
 				<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 				<div class="wp-block-group">
@@ -35,7 +35,7 @@
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|80"},"blockGap":"var:preset|spacing|20"},"@tablet":{"spacing":{"padding":{"top":"0"}}},"@mobile":{"spacing":{"padding":{"top":"0"}}}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--80)">
 				<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"3/4","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
-				<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-image.svg'; ?>" alt="Sample image" style="aspect-ratio:3/4;object-fit:cover"/></figure>
+				<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-image.svg'; ?>" alt="<?php echo esc_attr__( 'Sample image', 'suede' ); ?>" style="aspect-ratio:3/4;object-fit:cover"/></figure>
 				<!-- /wp:image -->
 				<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 				<div class="wp-block-group">
@@ -60,7 +60,7 @@
 			<!-- wp:group {"style":{"spacing":{"margin":{"top":"-160px"},"blockGap":"var:preset|spacing|20"},"@tablet":{"spacing":{"margin":{"top":"0"}}},"@mobile":{"spacing":{"margin":{"top":"0"}}}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group" style="margin-top:-160px">
 				<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"3/4","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
-				<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-image.svg'; ?>" alt="Sample image" style="aspect-ratio:3/4;object-fit:cover"/></figure>
+				<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-image.svg'; ?>" alt="<?php echo esc_attr__( 'Sample image', 'suede' ); ?>" style="aspect-ratio:3/4;object-fit:cover"/></figure>
 				<!-- /wp:image -->
 				<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 				<div class="wp-block-group">
@@ -81,7 +81,7 @@
 			<!-- wp:group {"style":{"spacing":{"padding":{"left":"var:preset|spacing|80","top":"var:preset|spacing|80"},"blockGap":"var:preset|spacing|20"},"@tablet":{"spacing":{"padding":{"left":"0","top":"0"}}},"@mobile":{"spacing":{"padding":{"left":"0","top":"0"}}}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--80);padding-left:var(--wp--preset--spacing--80)">
 				<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"4/3","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
-				<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-image.svg'; ?>" alt="Sample image" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+				<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/sample-image.svg'; ?>" alt="<?php echo esc_attr__( 'Sample image', 'suede' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 				<!-- /wp:image -->
 				<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 				<div class="wp-block-group">

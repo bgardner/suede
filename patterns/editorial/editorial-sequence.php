@@ -27,11 +27,11 @@
 				<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 				<p class="is-style-eyebrow"><?php echo esc_html__( 'Discovery', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:icon {"icon":"core/arrow-right","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"20px"}},"textColor":"accent","ariaLabel":"Right arrow icon"} /-->
+				<!-- wp:icon {"icon":"core/arrow-right","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"20px"}},"textColor":"accent","ariaLabel":<?php echo wp_json_encode( __( 'Right arrow icon', 'suede' ), JSON_HEX_TAG ); ?>} /-->
 				<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 				<p class="is-style-eyebrow"><?php echo esc_html__( 'Trust', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:icon {"icon":"core/arrow-right","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"20px"}},"textColor":"accent","ariaLabel":"Right arrow icon"} /-->
+				<!-- wp:icon {"icon":"core/arrow-right","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"20px"}},"textColor":"accent","ariaLabel":<?php echo wp_json_encode( __( 'Right arrow icon', 'suede' ), JSON_HEX_TAG ); ?>} /-->
 				<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 				<p class="is-style-eyebrow"><?php echo esc_html__( 'Influence', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
