@@ -315,7 +315,7 @@
 			},
 			"core/quote": {
 				"color": {
-					"background": "var(--wp--preset--color--black-10)"
+					"background": "var(--wp--preset--color--surface)"
 				},
 				"css": "{ border-inline-start: 2px solid var(--wp--preset--color--accent); }",
 				"elements": {
