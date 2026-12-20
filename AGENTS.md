@@ -1,4 +1,3 @@
-
 # AGENTS.md
 
 Suede is a refined WordPress block theme for creative design and AI-assisted development.
@@ -35,6 +34,17 @@ When creating an HTML mockup intended for WordPress implementation:
 - Keep page-specific content editable through the block editor.
 - Do not compromise an approved design solely to accommodate Suede’s defaults.
 
+## Page implementation
+
+- Use the No Title template for designed pages that require a shared header and footer without a generated page title.
+- Use the Blank template when the design requires an independent page structure.
+- Keep page-specific content in the page editor rather than shared templates.
+- Provide complete page compositions as patterns when reproducibility is required.
+- Configure homepage, posts page, and navigation assignments when site access is available.
+- Document required configuration when direct site access is unavailable.
+- Assign consistent navigation menus to the header and navigation overlay when both are used.
+- Treat existing page content as the source of truth after initial pattern insertion.
+
 ## Theme structure
 
 - `/templates/` contains page and post templates.
@@ -63,6 +73,7 @@ Retain only what serves the project. Do not preserve Suede’s creative decision
 
 - Validate block markup and theme configuration.
 - Verify consistency between the approved design, frontend rendering, and Site Editor.
-- Verify responsive behavior and accessibility.
-- Respect reduced-motion preferences.
+- Verify responsive behavior at mobile, tablet, and desktop viewport widths.
+- Verify accessibility and respect reduced-motion preferences.
 - Ensure content remains editable through native WordPress tools.
+- Check for placeholder content, links, and assets before production delivery.
