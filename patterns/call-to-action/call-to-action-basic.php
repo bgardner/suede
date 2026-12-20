@@ -2,7 +2,7 @@
 /**
  * Title: Call to action with text, button
  * Slug: suede/call-to-action-basic
- * Categories: suede-call-to-action
+ * Categories: call-to-action
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Call to Action"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}},"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained"}} -->

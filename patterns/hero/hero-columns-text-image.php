@@ -2,7 +2,7 @@
 /**
  * Title: Section with text, image, buttons
  * Slug: suede/hero-columns-text-image
- * Categories: suede-hero
+ * Categories: banner
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Hero Section"},"align":"full","style":{"spacing":{"margin":{"top":"0"},"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->

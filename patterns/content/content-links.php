@@ -2,7 +2,7 @@
 /**
  * Title: Section with image, buttons, social icons
  * Slug: suede/content-links
- * Categories: suede-content
+ * Categories: text
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Links"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}},"dimensions":{"minHeight":"100vh"}},"backgroundColor":"white","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->

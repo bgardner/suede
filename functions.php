@@ -43,28 +43,3 @@ function suede_enqueue_style_sheet() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'suede_enqueue_style_sheet' );
-
-/**
- * Register block pattern categories.
- */
-function suede_register_pattern_categories() {
-	$categories = [
-		'call-to-action' => __( 'Call to Action', 'suede' ),
-		'content'        => __( 'Content', 'suede' ),
-		'editorial'      => __( 'Editorial', 'suede' ),
-		'gallery'        => __( 'Gallery', 'suede' ),
-		'hero'           => __( 'Hero', 'suede' ),
-		'pricing'        => __( 'Pricing', 'suede' ),
-		'testimonial'    => __( 'Testimonial', 'suede' ),
-	];
-
-	foreach ( $categories as $slug => $label ) {
-		register_block_pattern_category(
-			"suede-{$slug}",
-			[
-				'label' => $label,
-			]
-		);
-	}
-}
-add_action( 'init', 'suede_register_pattern_categories' );

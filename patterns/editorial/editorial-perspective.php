@@ -2,7 +2,7 @@
 /**
  * Title: Perspective
  * Slug: suede/editorial-perspective
- * Categories: suede-editorial
+ * Categories: text
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Perspective"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"default"}} -->

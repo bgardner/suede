@@ -2,7 +2,7 @@
 /**
  * Title: Definitions
  * Slug: suede/editorial-definitions
- * Categories: suede-editorial
+ * Categories: text
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Definitions"},"style":{"spacing":{"blockGap":"0","margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"default"}} -->

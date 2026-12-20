@@ -2,7 +2,7 @@
 /**
  * Title: Pricing table with 2 columns
  * Slug: suede/pricing-2-columns
- * Categories: suede-pricing
+ * Categories: services
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Pricing"},"align":"full","style":{"spacing":{"margin":{"top":"0"},"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained","wideSize":"840px"}} -->

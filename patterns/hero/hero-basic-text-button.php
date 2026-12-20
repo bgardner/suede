@@ -2,7 +2,7 @@
 /**
  * Title: Section with text, button
  * Slug: suede/hero-basic-text-button
- * Categories: suede-hero
+ * Categories: banner
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Hero Section"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|100","bottom":"var:preset|spacing|100"}},"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained","contentSize":"1280px"}} -->

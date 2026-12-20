@@ -2,7 +2,7 @@
 /**
  * Title: Single testimonial with text, image
  * Slug: suede/testimonial-image
- * Categories: suede-testimonial
+ * Categories: testimonials
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Testimonial"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"},"margin":{"top":"0"}}},"layout":{"type":"constrained"}} -->

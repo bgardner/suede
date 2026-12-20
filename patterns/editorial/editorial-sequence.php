@@ -2,7 +2,7 @@
 /**
  * Title: Sequence
  * Slug: suede/editorial-sequence
- * Categories: suede-editorial
+ * Categories: text
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Sequence"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"default"}} -->

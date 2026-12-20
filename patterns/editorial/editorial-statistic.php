@@ -2,7 +2,7 @@
 /**
  * Title: Statistic
  * Slug: suede/editorial-statistic
- * Categories: suede-editorial
+ * Categories: text
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Statistic"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"0","margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"backgroundColor":"surface","layout":{"type":"default"}} -->

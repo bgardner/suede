@@ -2,7 +2,7 @@
 /**
  * Title: Reading guide
  * Slug: suede/editorial-reading-guide
- * Categories: suede-editorial
+ * Categories: text
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Reading Guide"},"style":{"spacing":{"padding":{"top":"15px","bottom":"15px","left":"var:preset|spacing|20","right":"var:preset|spacing|20"},"blockGap":"var:preset|spacing|10"}},"backgroundColor":"surface","layout":{"type":"flex","flexWrap":"wrap"}} -->

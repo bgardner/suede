@@ -2,7 +2,7 @@
 /**
  * Title: Gallery with offset images
  * Slug: suede/gallery-offset
- * Categories: suede-gallery
+ * Categories: gallery
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Gallery"},"align":"full","style":{"spacing":{"margin":{"top":"0"},"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->

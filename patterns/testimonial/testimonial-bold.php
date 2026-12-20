@@ -2,7 +2,7 @@
 /**
  * Title: Single testimonial with text
  * Slug: suede/testimonial-bold
- * Categories: suede-testimonial
+ * Categories: testimonials
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Testimonial"},"align":"full","style":{"spacing":{"margin":{"top":"0"}},"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"backgroundColor":"black","textColor":"white","layout":{"type":"constrained","wideSize":"1280px"}} -->

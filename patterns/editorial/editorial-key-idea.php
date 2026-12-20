@@ -2,7 +2,7 @@
 /**
  * Title: Key idea
  * Slug: suede/editorial-key-idea
- * Categories: suede-editorial
+ * Categories: text
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Key Idea"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"5px","margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}},"border":{"left":{"color":"var:preset|color|accent","width":"3px"},"top":[],"right":[],"bottom":[]}},"backgroundColor":"surface","layout":{"type":"default"}} -->
