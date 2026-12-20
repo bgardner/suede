@@ -19,6 +19,9 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 - Introduce custom CSS, JavaScript, or PHP only when necessary.
 - Never reference undefined preset slugs, unsupported block attributes, or unregistered styles.
 - Preserve existing preset slugs and identifiers when maintaining Suede itself.
+- Translate user-facing theme strings using the appropriate text domain and provide translator comments where context is needed.
+- Escape dynamic output according to its context.
+- Use `serialize_block_attributes()` for dynamically generated block attribute objects.
 - Ensure serialized block attributes and rendered HTML remain consistent.
 - Avoid unnecessary dependencies and abstractions.
 
@@ -27,9 +30,10 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 When creating an HTML mockup intended for WordPress implementation:
 
 - Use the design tokens defined in `theme.json`.
-- Use WordPress preset custom properties in the mockup and preserve fluid token behavior.
+- Use WordPress preset custom properties in the mockup, defining them when working outside WordPress.
+- Reproduce generated fluid typography, spacing, root padding, block gaps, layout widths, and font settings. Account for existing Global Styles when applicable.
 - Introduce new tokens when required by the creative direction.
-- Design compositions that translate into native WordPress blocks.
+- Map compositions to native WordPress blocks and editable content before implementation. Identify unsupported interactions or required custom behavior before design approval.
 - Preserve typography, proportions, spacing, hierarchy, and responsive behavior during implementation.
 - Keep page-specific content editable through the block editor.
 - Do not compromise an approved design solely to accommodate Suede’s defaults.
@@ -38,8 +42,9 @@ When creating an HTML mockup intended for WordPress implementation:
 
 - Use the No Title template for designed pages that require a shared header and footer without a generated page title.
 - Use the Blank template when the design requires an independent page structure.
+- Establish a meaningful primary H1 on title-free pages without assigning H1 indiscriminately to reusable patterns.
 - Keep page-specific content in the page editor rather than shared templates.
-- Provide complete page compositions as patterns when reproducibility is required.
+- Provide complete page compositions as patterns when reproducibility is required, documenting their intended page and template assignments.
 - Configure homepage, posts page, and navigation assignments when site access is available.
 - Document required configuration when direct site access is unavailable.
 - Assign consistent navigation menus to the header and navigation overlay when both are used.
@@ -57,13 +62,15 @@ When creating an HTML mockup intended for WordPress implementation:
 
 Suede provides a technical foundation, not a prescribed aesthetic. When forking Suede to create an independent theme, establish a visual language appropriate to the project.
 
-- Remove optional pattern subdirectories from `/patterns/`.
+- Remove all optional pattern subdirectories from `/patterns/`.
+- Place newly created patterns directly within `/patterns/` without introducing subdirectories.
 - Remove `/styles/block/` and unused style variations.
-- Remove unused assets, utilities, and supporting code.
+- Remove unused assets, utilities, and supporting code after checking retained markup, templates, and saved content.
 - Retain essential patterns, templates, and template parts until their replacements are established.
 - Adapt design tokens, typography, colors, spacing, and layout settings to the project.
 - When replacing typefaces, remove unused font files, unregister unused font families from `theme.json`, and update all associated references.
-- Update theme metadata, identifiers, text domains, and namespaces to reflect the new theme.
+- Update the theme directory, metadata, text domain, PHP prefixes, namespaces, stylesheet handles, pattern identifiers and references, CSS custom properties, keyframes, and other theme-specific identifiers.
+- Update visible credits, screenshots, and documentation while preserving applicable copyright, license, and attribution notices.
 - Replace `DESIGN.md` with guidance specific to the new visual language.
 - Verify dependencies and remove obsolete references when deleting files.
 
@@ -71,9 +78,10 @@ Retain only what serves the project. Do not preserve Suede’s creative decision
 
 ## Validation
 
-- Validate block markup and theme configuration.
-- Verify consistency between the approved design, frontend rendering, and Site Editor.
-- Verify responsive behavior at mobile, tablet, and desktop viewport widths.
+- Validate block markup, theme configuration, PHP syntax, and CSS against the target WordPress and PHP versions.
+- Compare the approved design, frontend rendering, and editor views at equivalent effective viewport widths using matching content and image crops.
+- Verify responsive behavior at mobile, tablet, and desktop viewport widths, including layout transitions and enlarged text.
 - Verify accessibility and respect reduced-motion preferences.
 - Ensure content remains editable through native WordPress tools.
 - Check for placeholder content, links, and assets before production delivery.
+- Report verified results, intentional differences, and untested behavior. Distinguish static validation from runtime testing.
