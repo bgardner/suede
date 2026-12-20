@@ -127,7 +127,7 @@ Favor square, direct geometry for buttons, form controls, separators, and primar
 
 Use borders and rules sparingly, typically at **1px**, to define structure. Avoid outlining every content group.
 
-Treat shadows as accents, not ambient decoration. Suede’s shadow vocabulary includes two neutral shadows (Soft and Strong) and two offset accent shadows (Solid and Subtle). Use neutral shadows to create separation and depth, and offset accent shadows for graphic emphasis. Use verified project presets and avoid routine card shadows across the interface.
+Treat shadows as accents, not ambient decoration. Suede’s shadow vocabulary includes two neutral shadows (Soft and Strong) and one offset black shadow (Solid ). Use neutral shadows to create separation and depth, and offset accent shadows for graphic emphasis. Use verified project presets and avoid routine card shadows across the interface.
 
 ### Interaction
 

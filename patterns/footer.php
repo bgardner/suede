@@ -2,7 +2,7 @@
 /**
  * Title: Footer
  * Slug: suede/footer
- * Categories: suede-footer
+ * Categories: footer
  * Block Types: core/template-part/footer
  * Template Types: footer
  */

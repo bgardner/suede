@@ -48,6 +48,7 @@ When creating an HTML mockup intended for WordPress implementation:
 Suede provides a technical foundation, not a prescribed aesthetic. When forking Suede to create an independent theme, establish a visual language appropriate to the project.
 
 - Remove optional pattern subdirectories from `/patterns/`.
+- Remove custom pattern category registrations from `functions.php` when removing optional patterns.
 - Remove `/styles/block/` and unused style variations.
 - Remove unused assets, utilities, and supporting code.
 - Retain essential patterns, templates, and template parts until their replacements are established.

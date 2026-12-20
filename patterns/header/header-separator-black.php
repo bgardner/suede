@@ -2,7 +2,7 @@
 /**
  * Title: Header - Separator (Black)
  * Slug: suede/header-separator-black
- * Categories: suede-header
+ * Categories: header
  * Block Types: core/template-part/header
  * Template Types: header
  */

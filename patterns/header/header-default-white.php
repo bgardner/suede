@@ -2,7 +2,7 @@
 /**
  * Title: Header - Default (White)
  * Slug: suede/header-default-white
- * Categories: suede-header
+ * Categories: header
  * Block Types: core/template-part/header
  * Template Types: header
  */
