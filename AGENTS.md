@@ -38,9 +38,10 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 ## Development
 
 - Prefer native WordPress blocks, settings, and capabilities.
+- Prefer native block layout controls, including Columns, Row, Stack, and Grid, over custom CSS for equivalent layouts. Introduce custom layout behavior only when native capabilities cannot achieve the intended design.
 - Use `theme.json` for global design decisions.
 - Use block attributes for individual design decisions.
-- Use block styles for optional visual treatments.
+- Prefer registered block styles for reusable, optional visual treatments and behaviors that should be selectable in the block editor. Use custom classes for contextual or composition-specific requirements.
 - Introduce custom CSS, JavaScript, or PHP only when necessary.
 - Never reference undefined preset slugs, unsupported block attributes, or unregistered styles.
 - Preserve existing preset slugs and identifiers when maintaining Suede itself.
@@ -108,7 +109,8 @@ Suede provides a technical foundation, not a prescribed aesthetic. When forking 
 - When replacing typefaces, remove unused font files, unregister unused font families from `theme.json`, and update all associated references.
 - Remove unused assets, utilities, and supporting code after checking retained markup, templates, and saved content.
 - Update the theme directory, metadata, text domain, PHP prefixes, namespaces, stylesheet handles, pattern identifiers and references, CSS custom properties, keyframes, and other theme-specific identifiers.
-- Update visible credits, screenshots, and documentation while preserving applicable copyright, license, and attribution notices.
+- Update visible credits, screenshots, and documentation.
+- Retain the root-level `LICENSE` file containing the full GNU GPL license text. Preserve applicable copyright and attribution notices and maintain consistent licensing metadata throughout the theme.
 - Replace `DESIGN.md` with guidance specific to the new visual language.
 - Update `AGENTS.md` to reflect the resulting theme’s architecture, conventions, retained behaviors, and workflow while preserving applicable development and validation principles. Document any retained utilities, controls, and opt-out mechanisms.
 - Verify dependencies and remove obsolete references when deleting files.
