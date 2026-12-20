@@ -76,7 +76,7 @@ Apply `-webkit-font-smoothing: antialiased` and `-moz-osx-font-smoothing: graysc
 
 ### Color
 
-Build primarily with black (`#000000`) and white (`#ffffff`). Use accent gold (`#aa6600`) for emphasis, interaction, rules, borders, and small moments of identity rather than as a dominant field color.
+Build primarily with Contrast (`contrast`, black, `#000000`) and Base (`base`, white, `#ffffff`). Use accent gold (`#aa6600`) for emphasis, interaction, rules, borders, and small moments of identity rather than as a dominant field color.
 
 Use Surface (`#eeeeee`), Subtle (`#999999`), and Muted (`#666666`) to establish hierarchy, distinguish content areas, and introduce tonal variation. Prefer the core palette over unrelated grays or secondary colors.
 
@@ -135,7 +135,7 @@ Inline text links should remain visibly identifiable, normally through an underl
 
 Primary buttons use the accent color with white, uppercase small text, medium weight, and generous padding. Outline buttons use a transparent background with an accent border and text. On hover, filled buttons become transparent with an accent border and text, while outline buttons become accent-filled with white text. Choose square, moderate, or rounded corner geometry according to the composition and apply it consistently within the experience.
 
-Check each button state against its actual background. On dark or image-led surfaces where the default treatment loses clarity, use black or white from the core palette to preserve contrast while retaining the same typography, padding, hover behavior, and corner geometry. Keep primary and secondary actions distinguishable.
+Check each button state against its actual background. On dark or image-led surfaces where the default treatment loses clarity, use Contrast or Base from the core palette to preserve contrast while retaining the same typography, padding, hover behavior, and corner geometry. Keep primary and secondary actions distinguishable.
 
 Interactive feedback should be immediate but quiet. Prefer color and border changes; use restrained transforms only when they clarify interaction. Provide visible focus states and distinct active, selected, or disabled states where applicable. Do not make an essential action discoverable only on hover.
 
