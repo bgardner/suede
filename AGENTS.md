@@ -65,6 +65,7 @@ When creating an HTML mockup intended for WordPress implementation:
 - Map compositions to native WordPress blocks and editable content before implementation. Identify unsupported interactions or required custom behavior before design approval.
 - Use native block alignment and layout settings to establish full-width backgrounds and constrained content where appropriate.
 - Prefer native responsive behavior. Introduce custom breakpoints only when necessary.
+- Preserve essential native functionality and responsive behavior where the approved design does not explicitly define a replacement.
 - Preserve typography, proportions, spacing, hierarchy, and responsive behavior during implementation.
 - Keep page-specific content editable through the block editor.
 - Compare the mockup and WordPress implementation at equivalent viewport widths, including 390px, 768px, and 1440px. Review navigation, column stacking, image cropping, text wrapping, and horizontal overflow.
