@@ -344,7 +344,7 @@
 			"background": "var(--wp--preset--color--base)",
 			"text": "var(--wp--preset--color--contrast)"
 		},
-		"css": "body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; } ::placeholder { opacity: 0.6; } .wp-site-blocks > footer { margin-block-start: 0; }",
+		"css": "body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; } ::placeholder { opacity: 0.6; } .wp-site-blocks > header, .wp-site-blocks > footer { margin-block-start: 0; }",
 		"elements": {
 			"button": {
 				"border": {
