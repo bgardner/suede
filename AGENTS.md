@@ -38,6 +38,7 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 ## Development
 
 - Prefer native WordPress blocks, settings, and capabilities.
+- Use dynamic blocks for contextual content and inherited queries for archive, index, and search templates. Preserve pagination and appropriate empty states.
 - Prefer native block layout controls, including Columns, Row, Stack, and Grid, over custom CSS for equivalent layouts. Introduce custom layout behavior only when native capabilities cannot achieve the intended design.
 - Use `theme.json` for global design decisions.
 - Use block attributes for individual design decisions.
@@ -45,6 +46,7 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 - Introduce custom CSS, JavaScript, or PHP only when necessary.
 - Never reference undefined preset slugs, unsupported block attributes, or unregistered styles.
 - Preserve existing preset slugs and identifiers when maintaining Suede itself.
+- Preserve intentional overrides of WordPress core defaults. Verify their effects before removing apparently redundant declarations.
 - Follow WordPress coding standards and maintain consistent formatting.
 - Document the rationale for non-obvious implementation decisions.
 - Translate user-facing theme strings using the appropriate text domain and provide translator comments where context is needed.
@@ -57,6 +59,7 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 
 When creating an HTML mockup intended for WordPress implementation:
 
+- Establish a distinct creative direction before designing individual sections. Treat typography, scale, composition, density, color, imagery, and rhythm as a cohesive system. Avoid generic compositions, repetitive patterns, and decoration that does not contribute to the project’s identity.
 - Use the project’s design tokens defined in `theme.json`. When establishing an independent visual identity, configure the project’s tokens before creating the mockup.
 - Define and reference WordPress preset custom properties for colors, font families, font sizes, and spacing when working outside WordPress.
 - Reproduce fluid typography using `clamp()` with the configured minimum and maximum sizes and viewport widths. Do not substitute maximum values for fluid behavior.
