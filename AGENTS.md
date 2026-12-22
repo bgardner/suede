@@ -86,6 +86,7 @@ When creating an HTML mockup intended for WordPress implementation:
 - Document required configuration when direct site access is unavailable.
 - Assign consistent navigation menus to the header and navigation overlay when both are used.
 - Treat existing page content as the source of truth after initial pattern insertion.
+- Set the top margin of adjacent full-width sections to 0 so the global block gap does not separate their backgrounds.
 
 ## Theme structure
 
