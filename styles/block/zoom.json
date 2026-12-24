@@ -9,6 +9,6 @@
 		"core/post-featured-image"
 	],
 	"styles": {
-		"css": "overflow: hidden; & img { transition: transform var(--suede-motion-slow) var(--suede-motion-ease); } &:hover img { transform: scale(var(--suede-motion-scale)); }"
+		"css": "overflow: hidden; & img { clip-path: inset(0); transition: clip-path var(--suede-motion-slow) var(--suede-motion-ease), transform var(--suede-motion-slow) var(--suede-motion-ease); } &:hover img { clip-path: inset(calc((1 - 1 / var(--suede-motion-scale)) * 50%)); transform: scale(var(--suede-motion-scale)); }"
 	}
 }
