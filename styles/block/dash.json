@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"title": "Dash",
+	"slug": "dash",
+	"blockTypes": [
+		"core/list"
+	],
+	"styles": {
+		"css": "list-style: none; padding-inline-start: 0; & li { padding-inline-start: var(--wp--preset--spacing--30); position: relative; } & li + li { margin-block-start: var(--wp--preset--spacing--10); } & li::before { border-top: 1px solid currentColor; content: \"\"; inset-inline-start: 0; position: absolute; top: 0.875em; width: var(--wp--preset--spacing--20); }"
+	}
+}
