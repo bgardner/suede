@@ -45,7 +45,7 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 - Prefer registered block styles for reusable, optional visual treatments and behaviors that should be selectable in the block editor. Use custom classes for contextual or composition-specific requirements.
 - Introduce custom CSS, JavaScript, or PHP only when necessary.
 - Never reference undefined preset slugs, unsupported block attributes, or unregistered styles.
-- Preserve existing preset slugs and identifiers when maintaining Suede itself.
+- Preserve existing preset slugs, block style names, pattern slugs, font file paths, and other identifiers when maintaining Suede itself. Child themes depend on them.
 - Preserve intentional overrides of WordPress core defaults. Verify their effects before removing apparently redundant declarations.
 - Follow WordPress coding standards and maintain consistent formatting.
 - Document the rationale for non-obvious implementation decisions.
@@ -121,6 +121,23 @@ Suede provides a technical foundation, not a prescribed aesthetic. When forking 
 - Verify dependencies and remove obsolete references when deleting files.
 
 Retain only what serves the project. Do not preserve Suede’s creative decisions solely because they are included in the original theme.
+
+## Child themes
+
+To distribute a design that depends on Suede, create a child theme. To create an independent theme, follow Building from Suede.
+
+- Set `Template: suede` and `Update URI: false` in the `style.css` header. Omit `Update URI` for themes hosted on WordPress.org, or set it to the update source when one exists.
+- Prefix the directory, text domain, and pattern slugs with `suede-`. Keep the display name independent.
+- Include only what differs from Suede. Inherit everything else.
+- Treat preset lists in `theme.json` as replacements, not additions. When changing colors, fonts, font sizes, or spacing, include every Suede preset the child still needs and preserve its slug.
+- When overriding `styles.css` in `theme.json`, preserve Suede’s rules unless intentionally replacing them.
+- Reference Suede's font files with their existing `file:./` paths. Do not copy them.
+- Do not enqueue Suede's stylesheet. Suede already loads it.
+- Convert templates, template parts, and Global Styles customized in the database into theme files. Skip unused templates.
+- Remove site-specific data from exported markup: `theme` attributes, navigation `ref` values, attachment IDs, and absolute URLs.
+- Bundle demo images only when their license permits redistribution.
+- Test by installing the packaged child theme on a clean site with Suede installed. Confirm that inherited fonts, templates, and patterns load from Suede.
+- Document required setup and any content the theme cannot package.
 
 ## Validation
 
