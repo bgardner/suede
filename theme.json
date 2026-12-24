@@ -217,8 +217,22 @@
 			},
 			"core/navigation-link": {
 				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xxx-small)",
+					"fontWeight": "500",
+					"letterSpacing": "0.05em",
 					"textTransform": "uppercase"
 				}
+			},
+			"core/navigation-submenu": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xxx-small)",
+					"fontWeight": "500",
+					"letterSpacing": "0.05em",
+					"textTransform": "uppercase"
+				}
+			},
+			"core/page-list": {
+				"css": ".wp-block-navigation & { font-size: var(--wp--preset--font-size--xxx-small); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }"
 			},
 			"core/post-comments-form": {
 				"css": "& .form-submit { margin-bottom: 0; }"
