@@ -46,7 +46,7 @@
 			<!-- /wp:group -->
 			<!-- wp:query-no-results -->
 				<!-- wp:paragraph -->
-				<p><?php esc_html_e( 'No results found.', 'suede' ); ?></p>
+				<p><?php echo esc_html__( 'No results found.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 			<!-- /wp:query-no-results -->
 		</div>
