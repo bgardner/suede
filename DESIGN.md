@@ -20,7 +20,7 @@ Treat the primary typeface, typography settings, palette, widths, spacing scale,
 
 When modifying an existing experience, preserve its established decisions unless the request requires changing them. Resolve unspecified details through the existing system before introducing new treatments. Do not turn a local change into an unsolicited redesign.
 
-This file defines design intent, not proof of an implementation. For WordPress work, inspect `theme.json`, style variations, registered block styles, patterns, and relevant assets before using named capabilities. Reuse existing presets and native controls where they support the intended result. Do not invent preset slugs, block styles, assets, or supported controls. If implementation differs from this guidance, identify the difference rather than silently changing the design specification or claiming a capability exists.
+This file defines design intent. Treat `theme.json` as the source of truth for implemented design tokens and settings. For WordPress work, inspect registered styles, patterns, templates, and relevant assets before using named capabilities. Reuse existing presets and native controls where they support the intended result. Do not invent preset slugs, block styles, assets, or supported controls. Identify discrepancies between design intent and implementation before proceeding.
 
 ## Visual thesis
 
@@ -58,17 +58,17 @@ Use **Google Sans Code** as the complementary monospace typeface for code, techn
 
 Maintain typographic continuity throughout the composition. Favor deliberate changes in scale over excessive variation in weight. Use generous line spacing for sustained reading and tighter line spacing for display typography. Let hierarchy and proportion create expression while preserving clarity and restraint.
 
-Use italics for emphasis, quotations, titles, and moments of editorial expression. Favor native font rendering over synthetic styling.
+Use italics for emphasis, quotations, titles, and moments of editorial expression. Prefer native italic or slant capabilities when available.
 
 A secondary or accent typeface may be introduced when it strengthens the subject or editorial character. Assign it a defined role, such as display headings or quotations, and preserve the primary face for supporting typography. Do not add typefaces solely to create variety.
 
-Set body text at **18px**, **400** weight, with a **1.75 line height**. Headings default to **500** weight with no added letter spacing. Use **1.0 line height** for display headings where the letterforms and wrapping remain clear; increase it for smaller or multiline headings when needed. Use **600** weight selectively for strong emphasis rather than as a default display weight.
+Set body text at **18px**, **400** weight, with **0.01em** letter spacing and a **1.75 line height**. Headings default to **500** weight, no added letter spacing, and a **1.0 line height**. Increase heading line spacing when smaller or multiline headings benefit from it. Use **600** weight selectively for strong emphasis rather than as a default display weight.
 
-Use the type scale **12, 14, 16, 18, 20, 24, 30, 36, 48, and 60px** as the standard hierarchy. Sizes above 18px may scale fluidly with the viewport. Display type may exceed 60px when its role requires greater presence; treat this as an intentional extension, not a new default. Avoid arbitrary intermediate sizes when the existing scale establishes the relationship.
+Use the type scale **12, 14, 16, 18, 20, 24, 30, 36, 48, and 60px** as the standard hierarchy. Sizes above 18px scale fluidly with the viewport. Display type may exceed 60px when its role requires greater presence; treat this as an intentional extension, not a new default. Avoid arbitrary intermediate sizes when the existing scale establishes the relationship.
 
 Keep supporting copy visibly subordinate without shrinking essential information into metadata. Reserve the smallest sizes for brief secondary information, not sustained reading.
 
-Use uppercase text, **0.05em** letter spacing, and **500** weight primarily for small navigation, labels, metadata, and eyebrows. Do not extend this treatment to long-form copy or prominent display typography.
+Use **12px** uppercase type, **0.05em** letter spacing, and **500** weight for buttons, navigation links, form labels, and quote citations. Use the **Eyebrow** block style for introductory labels and section markers, which follows the same treatment at **14px**. Reserve uppercase typography for brief interface and editorial elements rather than sustained reading or prominent display typography.
 
 Control wrapping through available width, type size, and balanced text where appropriate. Avoid isolated final words when they weaken the composition, but do not force desktop line breaks that become awkward on smaller screens. Keep heading semantics independent of visual size.
 
@@ -95,9 +95,9 @@ Use two global layout widths according to content. Introduce narrower local cons
 
 Treat **1280px** as the primary composition width for page sections, not a requirement that every element fill it. Backgrounds may span the viewport while inner content generally sits within a centered container. Explicitly constrain inner content of full-width blocks, including Cover blocks, to the theme’s wide alignment. Reading copy may retain its 640px measure within a wider composition. Do not constrain multi-column sections to the reading measure.
 
-Maintain consistent horizontal page gutters using the project’s existing values. When no values exist, choose gutters from the spacing scale and reduce them deliberately as the viewport narrows. Containers must retain usable edge space before reaching their maximum width.
+Use the **30** spacing preset for horizontal page gutters and the global block gap. Preserve consistent edge space across viewport widths and account for the theme’s root-padding-aware alignments when composing full-width sections.
 
-Use the spacing scale **10, 20, 30, 40, 60, 80, and 100px** for composition. Use smaller values to connect related elements and larger values to separate sections, ideas, or changes in visual mode. Major sections should usually receive more space than their internal relationships.
+Use the spacing scale **10, 20, 30, 40, 60, 80, and 100px** for composition. The 10px and 20px presets are fixed, while larger presets scale fluidly with the viewport. Use smaller values to connect related elements and larger values to separate sections, ideas, or changes in visual mode. Major sections should usually receive more space than their internal relationships.
 
 Compact interface gaps, icon-to-label spacing, and control padding may require values below 20px. Reuse the project’s existing compact spacing values; where none exist, establish a small consistent set rather than choosing a new value for each element.
 
@@ -123,7 +123,7 @@ Respect reduced-motion preferences. Accessibility should reinforce Suede’s cla
 
 ### Shape and depth
 
-Favor square, direct geometry for buttons, form controls, separators, and primary interface elements. Moderate or rounded geometry may be selected when it supports the subject or visual thesis. Treat that choice as part of the expression and apply it consistently within each control family; do not vary corners arbitrarily from element to element.
+Favor square, direct geometry for buttons, form controls, separators, and primary interface elements. When rounded geometry supports the subject or visual thesis, choose from the established radius scale of **4, 8, 12, 20, and 40px**. Apply the chosen geometry consistently within each control family rather than varying corners arbitrarily from element to element.
 
 Use borders and rules sparingly, typically at **1px**, to define structure. Avoid outlining every content group.
 
@@ -135,13 +135,13 @@ Inline text links should remain visibly identifiable, normally through an underl
 
 Primary buttons default to an Accent background with Base text, 12px uppercase type, 500 weight, 0.05em letter spacing, a 1.5 line height, and 15px vertical and 25px horizontal padding. Both filled and outline buttons use a 1px solid Accent border, with outline buttons using a transparent background. On hover, filled buttons become transparent with Contrast text, while outline buttons become Accent-filled with Base text. Buttons have square corners by default. Choose alternative corner geometry according to the composition and apply it consistently throughout the experience.
 
-Check each button state against its actual background. On dark or image-led surfaces where the default treatment loses clarity, use Contrast or Base from the core palette to preserve contrast while retaining the same typography, padding, hover behavior, and corner geometry. Keep primary and secondary actions distinguishable.
+Check each button state against its actual background. On dark or image-led surfaces where the default treatment loses clarity, adapt foreground, background, border, and focus colors using the core palette. Preserve the established typography, padding, corner geometry, and interaction pattern. Keep primary and secondary actions distinguishable.
 
 Interactive feedback should be immediate but quiet. Prefer color and border changes; use restrained transforms only when they clarify interaction. Provide visible focus states and distinct active, selected, or disabled states where applicable. Do not make an essential action discoverable only on hover.
 
 ### Iconography
 
-Use **Google Material Symbols Sharp**, with **200** weight and **48px optical size**, for interface and supporting iconography. Optical size is the icon design setting, not a required rendered dimension. Choose displayed size according to the control or composition.
+Favor **Google Material Symbols Sharp**, with **200** weight and **48px optical size**, when introducing interface and supporting iconography. Use SVG assets through native Image blocks where appropriate. Use **32px** as a reference size for supporting icons and adjust displayed dimensions according to the control or composition.
 
 Use simple, recognizable symbols to clarify meaning, navigation, or interaction. Maintain consistent weight and treatment, using `currentColor` where appropriate. Do not add icons to every heading, feature, or list item for decoration. Give icon-only controls accessible names; hide decorative icons from assistive technology when adjacent text already provides their meaning.
 
@@ -163,9 +163,9 @@ Use **Fade In** for subtle introductions and **Fade In Up** when directional mov
 
 In WordPress, use Suede’s **Fade In** (`is-style-fade-in`) and **Fade In Up** (`is-style-fade-in-up`) block styles on Group blocks. Wrap other blocks in a Group when entrance motion is desired. Preserve the existing CSS-based implementation without introducing JavaScript, custom attributes, or additional animation controls.
 
-Use **250ms** for quick interface transitions and **500ms** for larger visual movement, with **ease-out** timing. For directional entrance motion, use a travel distance of **30px**. For image zoom on hover, use a scale of **1.05** and contain the enlargement within the intended image area. Reserve zoom for imagery.
+Use **250ms** for quick interface transitions and **500ms** for larger visual movement, with **ease-out** timing. For directional entrance motion, use a travel distance of **30px**. Use the **Zoom** (`is-style-zoom`) block style on Cover, Image, and Post Featured Image blocks for a restrained hover scale of **1.05**. Contain the enlargement within the intended image area and reserve zoom for imagery.
 
-Scroll reveal is enabled by default in supporting desktop browsers. Add `no-scroll-reveal` to the Group inside the header template part to disable it.
+Scroll reveal is enabled by default at viewport widths of **600px and above** in supporting browsers when reduced motion is not requested. Add `no-scroll-reveal` to the Group inside the header template part to disable it.
 
 Treat motion as progressive enhancement. Content must remain immediately visible when animation is unsupported or reduced motion is requested. Meaning, navigation, and interaction must survive with motion disabled.
 
