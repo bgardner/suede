@@ -19,7 +19,7 @@
 		<p class="has-text-align-center has-x-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 		<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"xx-small"} -->
-		<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
+		<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder & Creative Director', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->
@@ -37,7 +37,7 @@
 			<p class="has-text-align-center has-x-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"xx-small"} -->
-			<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
+			<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder & Creative Director', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -53,7 +53,7 @@
 			<p class="has-text-align-center has-x-small-font-size" style="font-style:normal;font-weight:500;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__( 'Jennifer Kayne', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}},"typography":{"textAlign":"center"}},"fontSize":"xx-small"} -->
-			<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder &amp; Creative Director', 'suede' ); ?></p>
+			<p class="has-text-align-center has-xx-small-font-size" style="margin-top:0"><?php echo esc_html__( 'Founder & Creative Director', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
