@@ -133,7 +133,7 @@ Treat shadows as accents, not ambient decoration. Suede’s shadow vocabulary in
 
 Inline text links should remain visibly identifiable, normally through an underline. Navigation may use a consistent treatment appropriate to its context, with clear current and interactive states. Hover may shift toward the accent color where contrast remains readable.
 
-Primary buttons default to an Accent background with Base text, 14px type, 500 weight, and generous padding. Outline buttons use a transparent background with an Accent border. On hover, filled buttons become transparent with Contrast text, while outline buttons become Accent-filled with Base text. Choose square, moderate, or rounded corner geometry according to the composition and apply it consistently within the experience.
+Primary buttons default to an Accent background with Base text, 12px uppercase type, 500 weight, 0.05em letter spacing, a 1.5 line height, and 15px vertical and 25px horizontal padding. Both filled and outline buttons use a 1px solid Accent border, with outline buttons using a transparent background. On hover, filled buttons become transparent with Contrast text, while outline buttons become Accent-filled with Base text. Buttons have square corners by default. Choose alternative corner geometry according to the composition and apply it consistently throughout the experience.
 
 Check each button state against its actual background. On dark or image-led surfaces where the default treatment loses clarity, use Contrast or Base from the core palette to preserve contrast while retaining the same typography, padding, hover behavior, and corner geometry. Keep primary and secondary actions distinguishable.
 
