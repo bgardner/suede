@@ -388,8 +388,8 @@
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--xxx-small)",
 					"fontWeight": "500",
-					"lineHeight": "1.5",
 					"letterSpacing": "0.05em",
+					"lineHeight": "1.5",
 					"textTransform": "uppercase"
 				},
 				":hover": {
