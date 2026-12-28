@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Suede is a refined WordPress block theme for creative design and AI-assisted development.
+Suede is a refined foundation for creative design and AI-assisted development.
 
 ## Foundation
 

@@ -9,7 +9,7 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 == Description ==
 
-A refined WordPress block theme for creative design and AI-assisted development.
+A refined foundation for creative design and AI-assisted development.
 
 == Copyright ==
 

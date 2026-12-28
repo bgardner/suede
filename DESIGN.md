@@ -1,6 +1,6 @@
 # Suede
 
-Suede is a refined WordPress block theme for creative design and AI-assisted development. Its default visual language favors strong typography, generous space, deliberate contrast, purposeful imagery, and confident composition.
+Suede is a refined foundation for creative design and AI-assisted development. Its default visual language favors strong typography, generous space, deliberate contrast, purposeful imagery, and confident composition.
 
 Suede isn’t designed around a collection of styles. It’s designed around a system of decisions.
 
