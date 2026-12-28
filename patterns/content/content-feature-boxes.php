@@ -10,10 +10,10 @@
 	<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10","margin":{"bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
 	<div class="wp-block-group" style="margin-bottom:var(--wp--preset--spacing--60)">
 		<!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"xx-large"} -->
-		<h2 class="wp-block-heading has-text-align-center has-xx-large-font-size"><?php echo esc_html__( 'Meet Suede', 'suede' ); ?></h2>
+		<h2 class="wp-block-heading has-text-align-center has-xx-large-font-size"><?php esc_html_e( 'Meet Suede', 'suede' ); ?></h2>
 		<!-- /wp:heading -->
 		<!-- wp:paragraph {"align":"center"} -->
-		<p class="has-text-align-center"><?php echo esc_html__( 'Everything you need to build authority and presence.', 'suede' ); ?></p>
+		<p class="has-text-align-center"><?php esc_html_e( 'Everything you need to build authority and presence.', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->
@@ -25,10 +25,10 @@
 			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt=""  style="width:32px;height:auto"/></figure>
 			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
+			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php esc_html_e( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php echo esc_html__( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
+			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php esc_html_e( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -38,10 +38,10 @@
 			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt=""  style="width:32px;height:auto"/></figure>
 			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
+			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php esc_html_e( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php echo esc_html__( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
+			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php esc_html_e( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -51,10 +51,10 @@
 			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt=""  style="width:32px;height:auto"/></figure>
 			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
+			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php esc_html_e( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php echo esc_html__( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
+			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php esc_html_e( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -64,10 +64,10 @@
 			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt=""  style="width:32px;height:auto"/></figure>
 			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
+			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php esc_html_e( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php echo esc_html__( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
+			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php esc_html_e( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -77,10 +77,10 @@
 			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt=""  style="width:32px;height:auto"/></figure>
 			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
+			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php esc_html_e( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php echo esc_html__( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
+			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php esc_html_e( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -90,10 +90,10 @@
 			<figure class="wp-block-image aligncenter size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ) . '/assets/images/suede-mark.svg'; ?>" alt=""  style="width:32px;height:auto"/></figure>
 			<!-- /wp:image -->
 			<!-- wp:heading {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Feature Heading', 'suede' ); ?></h2>
+			<h2 class="wp-block-heading has-text-align-center is-style-eyebrow has-x-small-font-size"><?php esc_html_e( 'Feature Heading', 'suede' ); ?></h2>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"className":"is-style-balanced","style":{"typography":{"textAlign":"center"}},"fontSize":"x-small"} -->
-			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php echo esc_html__( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
+			<p class="has-text-align-center is-style-balanced has-x-small-font-size"><?php esc_html_e( 'Design and launch your WordPress website in minutes with Suede.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->

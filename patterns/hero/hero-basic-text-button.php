@@ -13,7 +13,7 @@
 		<hr class="wp-block-separator has-text-color has-accent-color has-alpha-channel-opacity has-accent-background-color has-background is-style-short"/>
 		<!-- /wp:separator -->
 		<!-- wp:paragraph {"className":"is-style-eyebrow","style":{"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|accent"}}}},"textColor":"accent"} -->
-		<p class="has-text-align-center is-style-eyebrow has-accent-color has-text-color has-link-color"><?php echo esc_html__( 'Available everywhere', 'suede' ); ?></p>
+		<p class="has-text-align-center is-style-eyebrow has-accent-color has-text-color has-link-color"><?php esc_html_e( 'Available everywhere', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 		<!-- wp:separator {"className":"is-style-short","backgroundColor":"accent"} -->
 		<hr class="wp-block-separator has-text-color has-accent-color has-alpha-channel-opacity has-accent-background-color has-background is-style-short"/>
@@ -21,15 +21,15 @@
 	</div>
 	<!-- /wp:group -->
 	<!-- wp:heading {"level":1,"className":"is-style-balanced","style":{"typography":{"textAlign":"center","fontSize":"72px"},"spacing":{"margin":{"top":"var:preset|spacing|20"}}}} -->
-	<h1 class="wp-block-heading has-text-align-center is-style-balanced" style="margin-top:var(--wp--preset--spacing--20);font-size:72px"><?php echo esc_html__( 'Design and launch your WordPress website in minutes.', 'suede' ); ?></h1>
+	<h1 class="wp-block-heading has-text-align-center is-style-balanced" style="margin-top:var(--wp--preset--spacing--20);font-size:72px"><?php esc_html_e( 'Design and launch your WordPress website in minutes.', 'suede' ); ?></h1>
 	<!-- /wp:heading -->
 	<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"},"spacing":{"margin":{"top":"var:preset|spacing|10"}}},"textColor":"subtle"} -->
-	<p class="has-text-align-center has-subtle-color has-text-color" style="margin-top:var(--wp--preset--spacing--10)"><?php echo esc_html__( 'Everything you need to build authority and presence.', 'suede' ); ?></p>
+	<p class="has-text-align-center has-subtle-color has-text-color" style="margin-top:var(--wp--preset--spacing--10)"><?php esc_html_e( 'Everything you need to build authority and presence.', 'suede' ); ?></p>
 	<!-- /wp:paragraph -->
 	<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 	<div class="wp-block-buttons">
 		<!-- wp:button {"style":{"spacing":{"padding":{"left":"var:preset|spacing|x-large","right":"var:preset|spacing|x-large","top":"var:preset|spacing|medium","bottom":"var:preset|spacing|medium"}},":hover":{"color":{"text":"var:preset|color|base"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}}},"fontSize":"xx-small"} -->
-		<div class="wp-block-button"><a class="wp-block-button__link has-xx-small-font-size has-custom-font-size wp-element-button" href="#" style="padding-top:var(--wp--preset--spacing--medium);padding-right:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--medium);padding-left:var(--wp--preset--spacing--x-large)"><?php echo esc_html__( 'Explore Suede →', 'suede' ); ?></a></div>
+		<div class="wp-block-button"><a class="wp-block-button__link has-xx-small-font-size has-custom-font-size wp-element-button" href="#" style="padding-top:var(--wp--preset--spacing--medium);padding-right:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--medium);padding-left:var(--wp--preset--spacing--x-large)"><?php esc_html_e( 'Explore Suede →', 'suede' ); ?></a></div>
 		<!-- /wp:button -->
 	</div>
 	<!-- /wp:buttons -->

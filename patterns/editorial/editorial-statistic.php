@@ -10,10 +10,10 @@
 	<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"left"}} -->
 	<div class="wp-block-group">
 		<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.25","textAlign":"right"},"spacing":{"padding":{"right":"var:preset|spacing|30"}},"border":{"right":{"color":"var:preset|color|accent","width":"1px"},"top":{},"bottom":{},"left":{}}},"fontSize":"xx-large"} -->
-		<p class="has-text-align-right has-xx-large-font-size" style="border-right-color:var(--wp--preset--color--accent);border-right-width:1px;padding-right:var(--wp--preset--spacing--30);line-height:1.25"><?php echo esc_html__( '75%', 'suede' ); ?></p>
+		<p class="has-text-align-right has-xx-large-font-size" style="border-right-color:var(--wp--preset--color--accent);border-right-width:1px;padding-right:var(--wp--preset--spacing--30);line-height:1.25"><?php esc_html_e( '75%', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 		<!-- wp:paragraph {"fontSize":"x-small"} -->
-		<p class="has-x-small-font-size"><?php echo esc_html__( 'Readers engage more with well-structured content.', 'suede' ); ?></p>
+		<p class="has-x-small-font-size"><?php esc_html_e( 'Readers engage more with well-structured content.', 'suede' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

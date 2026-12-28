@@ -23,10 +23,10 @@
 			<!-- wp:group {"style":{"spacing":{"blockGap":"0","padding":{"right":"var:preset|spacing|30","left":"var:preset|spacing|30","top":"var:preset|spacing|30","bottom":"var:preset|spacing|30"}},"dimensions":{"minHeight":"120px"}},"layout":{"type":"flex","orientation":"vertical","verticalAlignment":"center"}} -->
 			<div class="wp-block-group" style="min-height:120px;padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)">
 				<!-- wp:paragraph {"className":"is-style-eyebrow","style":{"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"textColor":"base"} -->
-				<p class="is-style-eyebrow has-base-color has-text-color has-link-color"><?php echo esc_html__( 'Perspective', 'suede' ); ?></p>
+				<p class="is-style-eyebrow has-base-color has-text-color has-link-color"><?php esc_html_e( 'Perspective', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:paragraph {"textColor":"subtle","fontSize":"x-small"} -->
-				<p class="has-subtle-color has-text-color has-x-small-font-size"><?php echo esc_html__( 'Small design decisions often lead to meaningful results.', 'suede' ); ?></p>
+				<p class="has-subtle-color has-text-color has-x-small-font-size"><?php esc_html_e( 'Small design decisions often lead to meaningful results.', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->

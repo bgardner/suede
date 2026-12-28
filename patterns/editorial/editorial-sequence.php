@@ -14,7 +14,7 @@
 			<!-- wp:group {"style":{"dimensions":{"minHeight":"80px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
 			<div class="wp-block-group" style="min-height:80px">
 				<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-				<p class="is-style-eyebrow"><?php echo esc_html__( 'Sequence', 'suede' ); ?></p>
+				<p class="is-style-eyebrow"><?php esc_html_e( 'Sequence', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -25,15 +25,15 @@
 			<!-- wp:group {"style":{"spacing":{"blockGap":"15px"},"dimensions":{"minHeight":"80px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
 			<div class="wp-block-group" style="min-height:80px">
 				<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-				<p class="is-style-eyebrow"><?php echo esc_html__( 'Discovery', 'suede' ); ?></p>
+				<p class="is-style-eyebrow"><?php esc_html_e( 'Discovery', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:icon {"icon":"core/arrow-right","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"20px"}},"textColor":"accent","ariaLabel":""} /-->
 				<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-				<p class="is-style-eyebrow"><?php echo esc_html__( 'Trust', 'suede' ); ?></p>
+				<p class="is-style-eyebrow"><?php esc_html_e( 'Trust', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:icon {"icon":"core/arrow-right","style":{"elements":{"link":{"color":{"text":"var:preset|color|accent"}}},"dimensions":{"width":"20px"}},"textColor":"accent","ariaLabel":""} /-->
 				<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-				<p class="is-style-eyebrow"><?php echo esc_html__( 'Influence', 'suede' ); ?></p>
+				<p class="is-style-eyebrow"><?php esc_html_e( 'Influence', 'suede' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->

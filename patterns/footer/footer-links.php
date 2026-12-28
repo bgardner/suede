@@ -15,16 +15,16 @@
 		<!-- wp:group {"style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.05em"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 		<div class="wp-block-group" style="letter-spacing:0.05em;text-transform:uppercase">
 			<!-- wp:paragraph -->
-			<p><a href="#" class="no-underline"><?php echo esc_html__( 'About', 'suede' ); ?></a></p>
+			<p><a href="#" class="no-underline"><?php esc_html_e( 'About', 'suede' ); ?></a></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph -->
-			<p><a href="#" class="no-underline"><?php echo esc_html__( 'Work', 'suede' ); ?></a></p>
+			<p><a href="#" class="no-underline"><?php esc_html_e( 'Work', 'suede' ); ?></a></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph -->
-			<p><a href="#" class="no-underline"><?php echo esc_html__( 'Journal', 'suede' ); ?></a></p>
+			<p><a href="#" class="no-underline"><?php esc_html_e( 'Journal', 'suede' ); ?></a></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph -->
-			<p><a href="#" class="no-underline"><?php echo esc_html__( 'Contact', 'suede' ); ?></a></p>
+			<p><a href="#" class="no-underline"><?php esc_html_e( 'Contact', 'suede' ); ?></a></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->

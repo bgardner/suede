@@ -12,14 +12,14 @@
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph -->
-			<p><strong><?php echo esc_html__( 'Pattern', 'suede' ); ?></strong></p>
+			<p><strong><?php esc_html_e( 'Pattern', 'suede' ); ?></strong></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"width":"65%"} -->
 		<div class="wp-block-column" style="flex-basis:65%">
 			<!-- wp:paragraph -->
-			<p><strong><?php echo esc_html__( 'Definition', 'suede' ); ?></strong></p>
+			<p><strong><?php esc_html_e( 'Definition', 'suede' ); ?></strong></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -30,14 +30,14 @@
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
-			<p style="font-style:normal;font-weight:500"><?php echo esc_html__( 'Reading Guide', 'suede' ); ?></p>
+			<p style="font-style:normal;font-weight:500"><?php esc_html_e( 'Reading Guide', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"width":"65%"} -->
 		<div class="wp-block-column" style="flex-basis:65%">
 			<!-- wp:paragraph -->
-			<p><?php echo esc_html__( 'Prepares readers for the structure of the article.', 'suede' ); ?></p>
+			<p><?php esc_html_e( 'Prepares readers for the structure of the article.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -48,14 +48,14 @@
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
-			<p style="font-style:normal;font-weight:500"><?php echo esc_html__( 'Key Idea', 'suede' ); ?></p>
+			<p style="font-style:normal;font-weight:500"><?php esc_html_e( 'Key Idea', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"width":"65%"} -->
 		<div class="wp-block-column" style="flex-basis:65%">
 			<!-- wp:paragraph -->
-			<p><?php echo esc_html__( 'Highlights the insight readers should remember.', 'suede' ); ?></p>
+			<p><?php esc_html_e( 'Highlights the insight readers should remember.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -66,14 +66,14 @@
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
-			<p style="font-style:normal;font-weight:500"><?php echo esc_html__( 'Definitions', 'suede' ); ?></p>
+			<p style="font-style:normal;font-weight:500"><?php esc_html_e( 'Definitions', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"width":"65%"} -->
 		<div class="wp-block-column" style="flex-basis:65%">
 			<!-- wp:paragraph -->
-			<p><?php echo esc_html__( 'Establishes a shared vocabulary for new ideas.', 'suede' ); ?></p>
+			<p><?php esc_html_e( 'Establishes a shared vocabulary for new ideas.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -84,14 +84,14 @@
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
-			<p style="font-style:normal;font-weight:500"><?php echo esc_html__( 'Perspective', 'suede' ); ?></p>
+			<p style="font-style:normal;font-weight:500"><?php esc_html_e( 'Perspective', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"width":"65%"} -->
 		<div class="wp-block-column" style="flex-basis:65%">
 			<!-- wp:paragraph -->
-			<p><?php echo esc_html__( 'Offers a viewpoint that reframes the discussion.', 'suede' ); ?></p>
+			<p><?php esc_html_e( 'Offers a viewpoint that reframes the discussion.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -102,14 +102,14 @@
 		<!-- wp:column {"width":"35%"} -->
 		<div class="wp-block-column" style="flex-basis:35%">
 			<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500"}}} -->
-			<p style="font-style:normal;font-weight:500"><?php echo esc_html__( 'Statistic', 'suede' ); ?></p>
+			<p style="font-style:normal;font-weight:500"><?php esc_html_e( 'Statistic', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 		<!-- wp:column {"width":"65%"} -->
 		<div class="wp-block-column" style="flex-basis:65%">
 			<!-- wp:paragraph -->
-			<p><?php echo esc_html__( 'Supports an important idea with compelling data.', 'suede' ); ?></p>
+			<p><?php esc_html_e( 'Supports an important idea with compelling data.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->

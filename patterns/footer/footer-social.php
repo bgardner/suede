@@ -29,7 +29,7 @@
 			</div>
 			<!-- /wp:group -->
 			<!-- wp:paragraph -->
-			<p><?php echo esc_html__( 'All rights reserved.', 'suede' ); ?></p>
+			<p><?php esc_html_e( 'All rights reserved.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->

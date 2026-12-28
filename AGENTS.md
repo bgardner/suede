@@ -50,6 +50,7 @@ Suede is a refined WordPress block theme for creative design and AI-assisted dev
 - Follow WordPress coding standards and maintain consistent formatting.
 - Document the rationale for non-obvious implementation decisions.
 - Translate user-facing theme strings using the appropriate text domain and provide translator comments where context is needed.
+- Use `esc_html_e()` and `esc_attr_e()` to print translated strings. Use `__()` for values passed to `serialize_block_attributes()`.
 - Escape dynamic output according to its context.
 - Use `serialize_block_attributes()` for dynamically generated block attribute objects.
 - Ensure serialized block attributes and rendered HTML remain consistent.

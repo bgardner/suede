@@ -29,12 +29,12 @@
 			</div>
 			<!-- /wp:group -->
 			<!-- wp:paragraph -->
-			<p><?php echo esc_html__( 'All rights reserved.', 'suede' ); ?></p>
+			<p><?php esc_html_e( 'All rights reserved.', 'suede' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 		<!-- wp:paragraph -->
-		<p><a href="https://briangardner.com/suede/" target="_blank" rel="noreferrer noopener" class="no-underline"><?php echo esc_html__( 'Designed with Suede.', 'suede' ); ?></a></p>
+		<p><a href="https://briangardner.com/suede/" target="_blank" rel="noreferrer noopener" class="no-underline"><?php esc_html_e( 'Designed with Suede.', 'suede' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->
