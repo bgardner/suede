@@ -17,6 +17,10 @@ Suede includes an AGENTS.md file that guides AI coding assistants through design
 
 DESIGN.md documents Suede's visual language for projects that use or extend it.
 
+To design within Suede's visual language, start with a prompt like this:
+
+"Design a website for [project and creative brief] using https://github.com/bgardner/suede. Read AGENTS.md and DESIGN.md first. Use Suede's design tokens, patterns, and native WordPress blocks to create a cohesive experience."
+
 To create an independent theme, start with a prompt like this:
 
 "Design an original website for [project and creative brief] using https://github.com/bgardner/suede as the technical foundation. Read AGENTS.md first. Establish an independent visual identity, adapt the design tokens, and create an HTML mockup for approval before implementing the design as a native WordPress block theme."
