@@ -23,8 +23,6 @@ To create an independent theme, start with a prompt like this:
 
 Replace the repository URL with your fork's URL when working from your own copy.
 
-The Suede Patterns plugin is optional and is not required for AI-assisted development.
-
 == Copyright ==
 
 Suede WordPress theme, (C) 2006-2026 Brian Gardner.

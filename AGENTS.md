@@ -57,7 +57,7 @@ Prioritize the guidance relevant to the current task and inspect additional file
 - Prefer registered block styles for reusable, optional visual treatments and behaviors that should be selectable in the block editor. Use custom classes for contextual or composition-specific requirements.
 - Introduce custom CSS, JavaScript, or PHP only when necessary.
 - Never reference undefined preset slugs, unsupported block attributes, or unregistered styles.
-- When maintaining Suede itself, preserve existing preset slugs, block style names, utility classes, pattern slugs, font file paths, and other identifiers, including those that appear unused. Child themes and Suede Patterns depend on them. This does not apply to independent themes built from Suede.
+- When maintaining Suede itself, preserve existing preset slugs, block style names, utility classes, pattern slugs, font file paths, and other identifiers, including those that appear unused. Child themes depend on them. This does not apply to independent themes built from Suede.
 - Preserve intentional overrides of WordPress core defaults. Verify their effects before removing apparently redundant declarations.
 - Follow WordPress coding standards and maintain consistent formatting.
 - Document the rationale for non-obvious implementation decisions.
