@@ -7,6 +7,6 @@
 		"core/social-links"
 	],
 	"styles": {
-		"css": "& li.wp-block-social-link { background-color: transparent; border: 1px solid currentColor; color: currentColor; }"
+		"css": "& li.wp-block-social-link { background-color: transparent; border: 1px solid var(--wp--preset--color--accent); color: inherit; } & .wp-block-social-link-anchor { padding: 0.5em; }"
 	}
 }
