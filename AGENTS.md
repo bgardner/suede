@@ -9,7 +9,6 @@ Suede is a refined foundation for creative design and AI-assisted development.
 - Read `DESIGN.md` when working within Suede’s visual language.
 - Inspect existing templates, patterns, block styles, and assets before introducing new ones.
 - Follow explicit project requirements when they differ from Suede’s design defaults.
-- Suede Patterns is an optional plugin for visual website building and is not required for theme development.
 
 ## Progressive discovery
 
@@ -115,15 +114,19 @@ When creating an HTML mockup intended for WordPress implementation:
 
 - `/templates/` contains page and post templates.
 - `/parts/` contains reusable template parts.
-- `/patterns/` contains essential patterns referenced by templates and template parts.
+- Root-level files within `/patterns/` contain essential patterns referenced by templates and template parts.
+- Subdirectories within `/patterns/` contain optional creative patterns.
 - `/styles/block/` contains optional block style variations.
 - `/assets/fonts/` contains bundled typefaces.
+- `/assets/images/` contains bundled imagery.
 
 ## Building from Suede
 
 Suede provides a technical foundation, not a prescribed aesthetic. When forking Suede to create an independent theme, establish a visual language appropriate to the project.
 
 - Establish the project’s typography, colors, spacing, layout settings, and design tokens in `theme.json` before creating mockups or page compositions.
+- Remove all optional pattern subdirectories from `/patterns/`.
+- Place newly created patterns directly within `/patterns/` without introducing subdirectories.
 - Remove `/styles/block/` and unused style variations.
 - Retain essential patterns, templates, and template parts until their replacements are established.
 - Review inherited templates and patterns for visual decisions that do not serve the project.
@@ -155,7 +158,7 @@ To distribute a design that depends on Suede, create a child theme. To create an
 - Convert templates, template parts, and Global Styles customized in the database into theme files. Skip unused templates.
 - Remove site-specific data from exported markup: `theme` attributes, navigation `ref` values, attachment IDs, and absolute URLs.
 - Bundle demo images only when their license permits redistribution.
-- Test by installing the packaged child theme on a clean site with Suede installed. Confirm that inherited fonts, templates, template parts, and essential patterns load from Suede.
+- Test by installing the packaged child theme on a clean site with Suede installed. Confirm that inherited fonts, templates, and patterns load from Suede.
 - Document required setup and any content the theme cannot package.
 
 ## Validation
