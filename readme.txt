@@ -11,6 +11,20 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 A refined foundation for creative design and AI-assisted development.
 
+== Using Suede with AI ==
+
+Suede includes an AGENTS.md file that guides AI coding assistants through design, development, and the translation of HTML mockups into native WordPress block themes.
+
+DESIGN.md documents Suede's visual language for projects that use or extend it.
+
+To create an independent theme, start with a prompt like this:
+
+"Design an original website for [project and creative brief] using https://github.com/bgardner/suede as the technical foundation. Read AGENTS.md first. Establish an independent visual identity, adapt the design tokens, and create an HTML mockup for approval before implementing the design as a native WordPress block theme."
+
+Replace the repository URL with your fork's URL when working from your own copy.
+
+The Suede Patterns plugin is optional and is not required for AI-assisted development.
+
 == Copyright ==
 
 Suede WordPress theme, (C) 2006-2026 Brian Gardner.

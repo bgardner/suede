@@ -11,6 +11,18 @@ Suede is a refined foundation for creative design and AI-assisted development.
 - Follow explicit project requirements when they differ from Suede’s design defaults.
 - Suede Patterns is an optional plugin for visual website building and is not required for theme development.
 
+## Progressive discovery
+
+Prioritize the guidance relevant to the current task and inspect additional files when necessary.
+
+- **Designing within Suede:** Read `theme.json` and `DESIGN.md`.
+- **Establishing an independent identity:** Read `theme.json` and Building from Suede.
+- **Creating an HTML mockup:** Read Design tokens and Design handoff.
+- **Building templates or patterns:** Inspect the relevant templates, template parts, and patterns.
+- **Implementing an approved design:** Read Design handoff and Page implementation.
+- **Adding functionality:** Inspect `functions.php` and determine whether native WordPress functionality already addresses the requirement.
+- **Creating a child theme:** Read Child themes and inspect the parent files being extended.
+
 ## Design tokens
 
 - Name color presets by semantic role rather than literal color value.
@@ -64,7 +76,16 @@ When creating an HTML mockup intended for WordPress implementation:
 - Establish a distinct creative direction before designing individual sections. Treat typography, scale, composition, density, color, imagery, and rhythm as a cohesive system. Avoid generic compositions, repetitive patterns, and decoration that does not contribute to the project’s identity.
 - Use the project’s design tokens defined in `theme.json`. When establishing an independent visual identity, configure the project’s tokens before creating the mockup.
 - Define and reference WordPress preset custom properties for colors, font families, font sizes, and spacing when working outside WordPress.
-- Reproduce fluid typography using `clamp()` with the configured minimum and maximum sizes and viewport widths. Do not substitute maximum values for fluid behavior.
+- Reproduce fluid typography using `clamp()` with the configured minimum and maximum font sizes and viewport widths. Calculate the preferred value using linear interpolation between those endpoints. Do not substitute maximum values for fluid behavior.
+
+  For a font size scaling from 32px to 60px between viewport widths of 320px and 1440px:
+
+  ```css
+  font-size: clamp(32px, calc(24px + 2.5vw), 60px);
+  ```
+
+  Derive these values from the project’s configuration rather than treating the example as a default.
+
 - Match layout widths, root padding, block gaps, spacing, and font settings. Account for existing Global Styles when applicable.
 - Introduce new tokens when required by the creative direction. Register reusable values in `theme.json` before referencing them in templates or patterns.
 - Map compositions to native WordPress blocks and editable content before implementation. Identify unsupported interactions or required custom behavior before design approval.
