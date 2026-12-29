@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Single testimonial with text, image
+ * Title: Testimonial with side image
  * Slug: suede/testimonial-image
  * Categories: testimonials
  */

@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Section with content boxes
+ * Title: Feature grid
  * Slug: suede/content-feature-boxes
  * Categories: text
  */

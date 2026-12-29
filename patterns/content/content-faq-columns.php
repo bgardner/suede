@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: FAQ section with columns
+ * Title: FAQ, two columns
  * Slug: suede/content-faq-columns
  * Categories: text
  */

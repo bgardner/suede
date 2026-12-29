@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Gallery with multi grid of images
+ * Title: Gallery with grid of images
  * Slug: suede/gallery-grid
  * Categories: gallery
  */

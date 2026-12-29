@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Section with text, button
+ * Title: Hero with centered text
  * Slug: suede/hero-basic-text-button
  * Categories: banner
  */

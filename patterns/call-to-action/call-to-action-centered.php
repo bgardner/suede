@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Call to action with text, buttons
+ * Title: Call to action, centered
  * Slug: suede/call-to-action-centered
  * Categories: call-to-action
  */

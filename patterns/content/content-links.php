@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Section with image, buttons, social icons
+ * Title: Link in bio
  * Slug: suede/content-links
  * Categories: text
  */

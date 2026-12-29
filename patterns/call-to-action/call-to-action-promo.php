@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Call to action with text, link
+ * Title: Call to action, promo bar
  * Slug: suede/call-to-action-promo
  * Categories: call-to-action
  */

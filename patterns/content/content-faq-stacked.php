@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: FAQ section
+ * Title: FAQ, stacked
  * Slug: suede/content-faq-stacked
  * Categories: text
  */

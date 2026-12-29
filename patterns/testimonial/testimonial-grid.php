@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Bold testimonial with grid of text
+ * Title: Testimonial grid
  * Slug: suede/testimonial-grid
  * Categories: testimonials
  */

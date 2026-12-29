@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Section with image, text, button
+ * Title: Hero with wide image
  * Slug: suede/hero-image-text-button
  * Categories: banner
  */

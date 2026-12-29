@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Call to action with text, button
+ * Title: Call to action, inline
  * Slug: suede/call-to-action-basic
  * Categories: call-to-action
  */

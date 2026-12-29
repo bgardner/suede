@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Single testimonial with text
+ * Title: Testimonial with large quote
  * Slug: suede/testimonial-bold
  * Categories: testimonials
  */
