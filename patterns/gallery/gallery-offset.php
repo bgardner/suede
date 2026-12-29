@@ -22,7 +22,7 @@
 					<h3 class="wp-block-heading"><?php esc_html_e( 'My Image', 'suede' ); ?></h3>
 					<!-- /wp:heading -->
 					<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-					<p class="is-style-eyebrow"><?php esc_html_e( 'Location — 2026', 'suede' ); ?></p>
+					<p class="is-style-eyebrow"><?php esc_html_e( 'Location — 2027', 'suede' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
@@ -43,7 +43,7 @@
 					<h3 class="wp-block-heading"><?php esc_html_e( 'My Image', 'suede' ); ?></h3>
 					<!-- /wp:heading -->
 					<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-					<p class="is-style-eyebrow"><?php esc_html_e( 'Location — 2026', 'suede' ); ?></p>
+					<p class="is-style-eyebrow"><?php esc_html_e( 'Location — 2027', 'suede' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
@@ -68,7 +68,7 @@
 					<h3 class="wp-block-heading"><?php esc_html_e( 'My Image', 'suede' ); ?></h3>
 					<!-- /wp:heading -->
 					<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-					<p class="is-style-eyebrow"><?php esc_html_e( 'Location — 2026', 'suede' ); ?></p>
+					<p class="is-style-eyebrow"><?php esc_html_e( 'Location — 2027', 'suede' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
@@ -89,7 +89,7 @@
 					<h3 class="wp-block-heading"><?php esc_html_e( 'My Image', 'suede' ); ?></h3>
 					<!-- /wp:heading -->
 					<!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-					<p class="is-style-eyebrow"><?php esc_html_e( 'Location — 2026', 'suede' ); ?></p>
+					<p class="is-style-eyebrow"><?php esc_html_e( 'Location — 2027', 'suede' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
